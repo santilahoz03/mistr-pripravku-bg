@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<title>Видове дърво — свойства и употреба</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap');
+@page { size: 210mm 297mm; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Montserrat', Arial, sans-serif; background: #F4EFE4; color: #16191C; font-size: 11pt; }
+:root { --dark: #14181C; --mid: #1E252C; --gold: #FFC21A; --blue: #5B9BFF; --paper: #F4EFE4; --light-text: #C8D0DC; }
+.page { page-break-after: always; width: 210mm; min-height: 297mm; padding: 0; display: flex; flex-direction: column; }
+.page-last { page-break-after: avoid; }
+.cover { background: var(--dark); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20mm; text-align: center; position: relative; }
+.cover-border { position: absolute; top: 10mm; left: 10mm; right: 10mm; bottom: 10mm; border: 2px solid rgba(255,194,26,0.3); border-radius: 8px; pointer-events: none; }
+.cover-badge { font-size: 8pt; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 12mm; font-weight: 700; }
+.cover-title { font-size: 28pt; font-weight: 900; color: white; line-height: 1.1; margin-bottom: 6mm; }
+.cover-title span { color: var(--gold); }
+.cover-subtitle { font-size: 11pt; color: var(--light-text); max-width: 120mm; line-height: 1.6; margin-bottom: 10mm; }
+.cover-count { display: flex; gap: 8mm; margin-top: 8mm; }
+.count-box { background: var(--mid); border: 2px solid rgba(255,194,26,0.3); border-radius: 8px; padding: 5mm 8mm; text-align: center; }
+.count-box .num { display: block; font-size: 20pt; font-weight: 900; color: var(--gold); }
+.count-box .lbl { display: block; font-size: 7.5pt; color: var(--light-text); text-transform: uppercase; letter-spacing: 1px; margin-top: 1mm; }
+.cover-footer { font-size: 7.5pt; color: rgba(200,208,220,0.4); text-transform: uppercase; letter-spacing: 1.5px; margin-top: 12mm; }
+.content-page { background: var(--paper); padding: 12mm 14mm; }
+.page-header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 3mm; border-bottom: 1px solid rgba(0,0,0,0.1); margin-bottom: 5mm; font-size: 8pt; }
+.brand { font-weight: 800; letter-spacing: 1px; text-transform: uppercase; font-size: 8pt; }
+.pn { color: rgba(0,0,0,0.4); }
+.section-label { font-size: 7.5pt; letter-spacing: 1.5px; text-transform: uppercase; color: var(--blue); font-weight: 700; margin-bottom: 4mm; padding-bottom: 2mm; border-bottom: 1px solid rgba(91,155,255,0.2); }
+.h2 { font-size: 14pt; font-weight: 900; color: var(--dark); margin-bottom: 3mm; }
+.h2 span { color: var(--gold); }
+.wood-card { background: white; border-radius: 8px; padding: 4mm 5mm; margin-bottom: 3.5mm; display: flex; gap: 4mm; align-items: flex-start; border-left: 3px solid var(--gold); }
+.wood-card.bl { border-left-color: var(--blue); }
+.wood-icon { font-size: 18pt; min-width: 10mm; text-align: center; }
+.wood-body { flex: 1; }
+.wood-name { font-size: 10pt; font-weight: 800; color: var(--dark); margin-bottom: 0.5mm; }
+.wood-latin { font-size: 7.5pt; color: rgba(0,0,0,0.4); font-style: italic; margin-bottom: 1.5mm; }
+.wood-desc { font-size: 8.5pt; color: #555; line-height: 1.5; margin-bottom: 1.5mm; }
+.wood-props { display: flex; gap: 2mm; flex-wrap: wrap; }
+.prop { font-size: 7.5pt; padding: 2pt 6pt; border-radius: 4px; font-weight: 600; }
+.prop-h { background: rgba(255,194,26,0.15); color: #7a5a00; }
+.prop-p { background: rgba(91,155,255,0.12); color: #1a4a99; }
+.prop-u { background: rgba(61,170,106,0.12); color: #1a5a3a; }
+.table-wrap { background: white; border-radius: 8px; overflow: hidden; margin-bottom: 5mm; }
+.table-wrap table { width: 100%; border-collapse: collapse; font-size: 8pt; }
+.table-wrap th { background: var(--dark); color: white; padding: 2.5mm 2.5mm; text-align: left; font-weight: 700; font-size: 7.5pt; }
+.table-wrap td { padding: 2mm 2.5mm; border-bottom: 1px solid rgba(0,0,0,0.06); color: #444; vertical-align: top; }
+.table-wrap tr:last-child td { border-bottom: none; }
+.table-wrap tr:nth-child(even) td { background: rgba(0,0,0,0.02); }
+.tip-box { background: white; border-radius: 8px; padding: 4mm 6mm; border-left: 4px solid var(--gold); margin-bottom: 4mm; font-size: 9pt; color: #444; line-height: 1.5; }
+.closing-page { background: var(--dark); color: white; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20mm; text-align: center; position: relative; }
+.closing-border { position: absolute; top: 10mm; left: 10mm; right: 10mm; bottom: 10mm; border: 2px solid rgba(255,194,26,0.2); border-radius: 8px; pointer-events: none; }
+.closing-icon { font-size: 42pt; margin-bottom: 7mm; }
+.closing-h1 { font-size: 22pt; font-weight: 900; color: white; margin-bottom: 4mm; line-height: 1.2; }
+.closing-h1 span { color: var(--gold); }
+.closing-p { font-size: 10.5pt; color: var(--light-text); max-width: 130mm; line-height: 1.65; margin-bottom: 10mm; }
+.closing-footer { font-size: 7.5pt; color: rgba(200,208,220,0.4); text-transform: uppercase; letter-spacing: 1.5px; }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="page cover">
+  <div class="cover-border"></div>
+  <div class="cover-badge">Майстор на Приспособленията — Материали</div>
+  <h1 class="cover-title">Видове дърво —<br><span>свойства и употреба</span></h1>
+  <p class="cover-subtitle">11 вида дървесина + шперплат и МДФ: твърдост, цена, употреба и честите грешки</p>
+  <div class="cover-count">
+    <div class="count-box"><span class="num">11</span><span class="lbl">Вида</span></div>
+    <div class="count-box"><span class="num">+2</span><span class="lbl">Плочи</span></div>
+    <div class="count-box"><span class="num">📊</span><span class="lbl">Таблица</span></div>
+  </div>
+  <p class="cover-footer">Майстор на Приспособленията · Материали · 2026</p>
+</div>
+
+<!-- PAGE 2: HARDWOODS 1-6 -->
+<div class="page content-page">
+  <div class="page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 2</span></div>
+  <p class="section-label">Листопадна дървесина (твърда)</p>
+  <div class="wood-card"><div class="wood-icon">🟫</div><div class="wood-body"><div class="wood-name">Дъб (Quercus)</div><div class="wood-latin">Quercus robur / petraea — Европейски дъб</div><p class="wood-desc">Плътна, издръжлива дървесина с красива текстура. Идеален за мебели, подове и приспособления. Трудно се реже тъпи остриета — поддържай заточени. Реагира на желязо (потъмнява).</p><div class="wood-props"><span class="prop prop-h">Janka: 1290</span><span class="prop prop-p">Цена: Средна</span><span class="prop prop-u">Маси, подове, приспособления</span></div></div></div>
+  <div class="wood-card bl"><div class="wood-icon">🟤</div><div class="wood-body"><div class="wood-name">Бук (Fagus sylvatica)</div><div class="wood-latin">Fagus sylvatica — Европейски бук</div><p class="wood-desc">Равномерна текстура, лесен за обработка. Любима дървесина за приспособления, работни плотове и инструменти. Поема влага — не е за вънка. Лесно се залепва и боядисва.</p><div class="wood-props"><span class="prop prop-h">Janka: 1300</span><span class="prop prop-p">Цена: Ниска</span><span class="prop prop-u">Приспособления, маси, столове</span></div></div></div>
+  <div class="wood-card"><div class="wood-icon">🟡</div><div class="wood-body"><div class="wood-name">Ясен (Fraxinus excelsior)</div><div class="wood-latin">Fraxinus excelsior — Европейски ясен</div><p class="wood-desc">Гъвкав и твърд — идеален за дръжки на инструменти, стълби и спортно оборудване. Красива светла текстура. Пори в паралелни линии. Добре реагира на пара (огъване).</p><div class="wood-props"><span class="prop prop-h">Janka: 1320</span><span class="prop prop-p">Цена: Средна</span><span class="prop prop-u">Дръжки, стълби, спорт</span></div></div></div>
+  <div class="wood-card bl"><div class="wood-icon">⬛</div><div class="wood-body"><div class="wood-name">Орех (Juglans regia)</div><div class="wood-latin">Juglans regia — Персийски орех</div><p class="wood-desc">Тъмнокафяв, благороден вид. Лесен за обработка, красив финиш. Скъп — ползвай за акцентни детайли. Много добра устойчивост на удари. Идеален за ружа, дръжки, декорации.</p><div class="wood-props"><span class="prop prop-h">Janka: 1010</span><span class="prop prop-p">Цена: Скъпа</span><span class="prop prop-u">Декорации, ружа, рамки</span></div></div></div>
+  <div class="wood-card"><div class="wood-icon">🍒</div><div class="wood-body"><div class="wood-name">Черешня (Prunus avium)</div><div class="wood-latin">Prunus avium — Дива черешня</div><p class="wood-desc">Топъл червеникавокафяв цвят. Потъмнява и красивее с времето. Лесна за обработка. За мебели от висок клас и музикални инструменти. Пори фини — финиш без запълнители.</p><div class="wood-props"><span class="prop prop-h">Janka: 950</span><span class="prop prop-p">Цена: Средна</span><span class="prop prop-u">Мебели висок клас, декор</span></div></div></div>
+  <div class="wood-card bl"><div class="wood-icon">⚪</div><div class="wood-body"><div class="wood-name">Габър (Carpinus betulus)</div><div class="wood-latin">Carpinus betulus — Европейски габър</div><p class="wood-desc">Изключително твърд и издръжлив — за части подложени на силно износване. Труден за ообработка. Ползван за зъбни колела, дъски за рязане и работни повърхности.</p><div class="wood-props"><span class="prop prop-h">Janka: 1680</span><span class="prop prop-p">Цена: Ниска</span><span class="prop prop-u">Режещи повърхности, износване</span></div></div></div>
+</div>
+
+<!-- PAGE 3: SOFTWOODS + BOARDS -->
+<div class="page content-page">
+  <div class="page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 3</span></div>
+  <p class="section-label">Иглолистна дървесина (мека) + плочи</p>
+  <div class="wood-card"><div class="wood-icon">🌲</div><div class="wood-body"><div class="wood-name">Бор (Pinus sylvestris)</div><div class="wood-latin">Pinus sylvestris — Scots Pine</div><p class="wood-desc">Най-разпространената строителна дървесина. Лесна обработка, евтина. Мека — получава вдлъбнатини при удари. Смолиста — може да пречи на боята (грунд с шеллак). За прости мебели и конструкции.</p><div class="wood-props"><span class="prop prop-h">Janka: 870</span><span class="prop prop-p">Цена: Евтина</span><span class="prop prop-u">Мебели, конструкции, рафтове</span></div></div></div>
+  <div class="wood-card bl"><div class="wood-icon">🎄</div><div class="wood-body"><div class="wood-name">Смърч (Picea abies)</div><div class="wood-latin">Picea abies — Norway Spruce</div><p class="wood-desc">Много лека и мека. Бели пори. Ползва се в строителство и за акустични инструменти (китари, цигулки). Лесна за рязане — понякога прекалено мека за мебели с интензивна употреба.</p><div class="wood-props"><span class="prop prop-h">Janka: 480</span><span class="prop prop-p">Цена: Евтина</span><span class="prop prop-u">Акустика, строителство, покриви</span></div></div></div>
+  <div class="wood-card"><div class="wood-icon">🌳</div><div class="wood-body"><div class="wood-name">Лиственица (Larix decidua)</div><div class="wood-latin">Larix decidua — European Larch</div><p class="wood-desc">Единственото листопадно иглолистно дърво. Много по-твърда от бор и смърч. Естествено устойчива на влага и гниене. Идеална за градинска мебел и фасади. Красива жилеста текстура.</p><div class="wood-props"><span class="prop prop-h">Janka: 830</span><span class="prop prop-p">Цена: Средна</span><span class="prop prop-u">Градина, фасади, тераси</span></div></div></div>
+
+  <p class="section-label" style="margin-top:4mm">Инженерни плочи</p>
+  <div class="wood-card"><div class="wood-icon">📋</div><div class="wood-body"><div class="wood-name">Шперплат (Plywood)</div><p class="wood-desc">Слоеве фурнир залепени кръстосано — стабилен, не се деформира. Лицевите слоеве определят класа (Birch Plywood = финес). За корпуси, приспособления и работни плотове. Дебелини: 9–21 mm.</p><div class="wood-props"><span class="prop prop-h">Стабилен</span><span class="prop prop-p">Цена: Средна</span><span class="prop prop-u">Корпуси, приспособления</span></div></div></div>
+  <div class="wood-card bl"><div class="wood-icon">🟫</div><div class="wood-body"><div class="wood-name">МДФ (MDF)</div><p class="wood-desc">Дърводелски влакна + лепило, пресовани. Гладка повърхност — идеал за боядисване. Тежко, не обича влагата. Прахът е опасен — маска при рязане (задължително!). За боядисани части и приспособления.</p><div class="wood-props"><span class="prop prop-h">Гладко</span><span class="prop prop-p">Цена: Евтина</span><span class="prop prop-u">Шаблони, боядисани части</span></div></div></div>
+</div>
+
+<!-- PAGE 4: COMPARISON TABLE + WHERE TO BUY -->
+<div class="page content-page">
+  <div class="page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 4</span></div>
+  <p class="section-label">Таблица за сравнение</p>
+  <div class="table-wrap">
+    <table>
+      <tr><th>Вид</th><th>Janka</th><th>Цена</th><th>Влага</th><th>Лесна обработка</th><th>Финиш</th></tr>
+      <tr><td>Дъб</td><td>1290</td><td>Средна</td><td>Добра</td><td>⭐⭐</td><td>Маслен лак</td></tr>
+      <tr><td>Бук</td><td>1300</td><td>Ниска</td><td>Лоша</td><td>⭐⭐⭐</td><td>Масло / лак</td></tr>
+      <tr><td>Ясен</td><td>1320</td><td>Средна</td><td>Средна</td><td>⭐⭐</td><td>Маслен лак</td></tr>
+      <tr><td>Орех</td><td>1010</td><td>Скъпа</td><td>Средна</td><td>⭐⭐⭐</td><td>Масло</td></tr>
+      <tr><td>Черешня</td><td>950</td><td>Средна</td><td>Средна</td><td>⭐⭐⭐</td><td>Масло / шеллак</td></tr>
+      <tr><td>Габър</td><td>1680</td><td>Ниска</td><td>Добра</td><td>⭐</td><td>Масло</td></tr>
+      <tr><td>Бор</td><td>870</td><td>Евтина</td><td>Средна</td><td>⭐⭐⭐</td><td>Лак / боя</td></tr>
+      <tr><td>Смърч</td><td>480</td><td>Евтина</td><td>Лоша</td><td>⭐⭐⭐</td><td>Лак / боя</td></tr>
+      <tr><td>Лиственица</td><td>830</td><td>Средна</td><td>Отлична</td><td>⭐⭐</td><td>Маслен лак / без</td></tr>
+      <tr><td>Шперплат</td><td>—</td><td>Средна</td><td>Средна</td><td>⭐⭐⭐</td><td>Лак / боя / без</td></tr>
+      <tr><td>МДФ</td><td>—</td><td>Евтина</td><td>Лоша</td><td>⭐⭐⭐</td><td>Боя (грунд!</td></tr>
+    </table>
+  </div>
+
+  <p class="section-label" style="margin-top:4mm">Къде да купиш в България</p>
+  <div class="tip-box">Baumax и Praktiker носят основния асортимент: бор, шперплат и МДФ. За дъб, бук, лиственица — търси местен дъскорезница или специализиран магазин. В Пловдив, София и Варна има складове за твърди дървесини.</div>
+  <div class="tip-box" style="border-left-color:var(--blue)">Онлайн: Дървесинаг BG, Дърворезница.bg — масив в нестандартни размери. При поръчка над 50 lv. обикновено доставката е безплатна в рамките на града.</div>
+  <div class="tip-box" style="border-left-color:#3DAA6A">Шперплат бреза 21 mm: за приспособления е идеал. Строителен шперплат (тополов) е по-евтин, но не е постоянно плосък — за мебели избирай бреза.</div>
+</div>
+
+<!-- CLOSING -->
+<div class="page closing-page page-last">
+  <div class="closing-border"></div>
+  <div class="closing-icon">🌲</div>
+  <h2 class="closing-h1">Правилното дърво за<br><span>правилния проект</span></h2>
+  <p class="closing-p">Материалът е 50% от успеха на проекта. Не се опитвай да режеш дъб с тъпо острие и да боядисваш МДФ без грунд. Знаеш видовете — вземи правилното решение от начало.</p>
+  <p class="closing-footer">Майстор на Приспособленията · Видове дърво · 2026</p>
+</div>
+
+</body>
+</html>

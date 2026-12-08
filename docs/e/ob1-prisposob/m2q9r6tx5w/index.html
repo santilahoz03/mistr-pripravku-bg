@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<title>Наръчник за първите приспособления — Топ 10</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap');
+@page { size: 210mm 297mm; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Montserrat', Arial, sans-serif; background: #F4EFE4; color: #16191C; font-size: 11pt; }
+:root { --dark: #14181C; --mid: #1E252C; --gold: #FFC21A; --blue: #5B9BFF; --paper: #F4EFE4; --light-text: #C8D0DC; }
+.page { page-break-after: always; width: 210mm; min-height: 297mm; padding: 0; display: flex; flex-direction: column; }
+.page-last { page-break-after: avoid; }
+.cover { background: var(--dark); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20mm; text-align: center; position: relative; }
+.cover-border { position: absolute; top: 10mm; left: 10mm; right: 10mm; bottom: 10mm; border: 2px solid rgba(255,194,26,0.3); border-radius: 8px; pointer-events: none; }
+.cover-badge { font-size: 8pt; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 12mm; font-weight: 700; }
+.cover-title { font-size: 28pt; font-weight: 900; color: white; line-height: 1.1; margin-bottom: 6mm; }
+.cover-title span { color: var(--gold); }
+.cover-subtitle { font-size: 11pt; color: var(--light-text); max-width: 120mm; line-height: 1.6; margin-bottom: 10mm; }
+.cover-count { display: flex; gap: 8mm; margin-top: 8mm; }
+.count-box { background: var(--mid); border: 2px solid rgba(255,194,26,0.3); border-radius: 8px; padding: 5mm 8mm; text-align: center; }
+.count-box .num { display: block; font-size: 20pt; font-weight: 900; color: var(--gold); }
+.count-box .lbl { display: block; font-size: 7.5pt; color: var(--light-text); text-transform: uppercase; letter-spacing: 1px; margin-top: 1mm; }
+.cover-footer { font-size: 7.5pt; color: rgba(200,208,220,0.4); text-transform: uppercase; letter-spacing: 1.5px; margin-top: 12mm; }
+.content-page { background: var(--paper); padding: 13mm 15mm; }
+.page-header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 3mm; border-bottom: 1px solid rgba(0,0,0,0.1); margin-bottom: 6mm; font-size: 8pt; }
+.brand { font-weight: 800; letter-spacing: 1px; text-transform: uppercase; font-size: 8pt; }
+.pn { color: rgba(0,0,0,0.4); }
+.section-label { font-size: 7.5pt; letter-spacing: 1.5px; text-transform: uppercase; color: var(--blue); font-weight: 700; margin-bottom: 5mm; padding-bottom: 2mm; border-bottom: 1px solid rgba(91,155,255,0.2); }
+.jig-card { background: white; border-radius: 10px; padding: 5mm 7mm; margin-bottom: 5mm; border-left: 4px solid var(--gold); display: flex; gap: 5mm; align-items: flex-start; }
+.jig-card.bl { border-left-color: var(--blue); }
+.jig-num { font-size: 20pt; font-weight: 900; color: var(--gold); min-width: 11mm; text-align: center; padding-top: 1mm; flex-shrink: 0; }
+.jig-num.b { color: var(--blue); }
+.jig-body { flex: 1; }
+.jig-name { font-size: 10.5pt; font-weight: 800; color: var(--dark); margin-bottom: 1mm; line-height: 1.3; }
+.jig-en { display: block; font-size: 8pt; font-weight: 400; color: rgba(0,0,0,0.4); letter-spacing: 0.3px; margin-top: 0.5mm; }
+.jig-desc { font-size: 9.5pt; color: #555; line-height: 1.55; margin-bottom: 2mm; }
+.jig-tags { display: flex; gap: 2mm; flex-wrap: wrap; }
+.tag { font-size: 7.5pt; padding: 2pt 6pt; border-radius: 4px; font-weight: 600; }
+.tag-g { background: rgba(255,194,26,0.15); color: #7a5a00; }
+.tag-b { background: rgba(91,155,255,0.12); color: #1a4a99; }
+.tag-t { background: rgba(61,170,106,0.12); color: #1a5a3a; }
+.tip-box { background: white; border-radius: 8px; padding: 4mm 6mm; border-left: 4px solid var(--gold); margin-bottom: 4mm; font-size: 9pt; color: #444; line-height: 1.5; }
+.closing-page { background: var(--dark); color: white; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20mm; text-align: center; position: relative; }
+.closing-border { position: absolute; top: 10mm; left: 10mm; right: 10mm; bottom: 10mm; border: 2px solid rgba(255,194,26,0.2); border-radius: 8px; pointer-events: none; }
+.closing-icon { font-size: 42pt; margin-bottom: 7mm; }
+.closing-h1 { font-size: 22pt; font-weight: 900; color: white; margin-bottom: 4mm; line-height: 1.2; }
+.closing-h1 span { color: var(--gold); }
+.closing-p { font-size: 10.5pt; color: var(--light-text); max-width: 130mm; line-height: 1.65; margin-bottom: 10mm; }
+.closing-footer { font-size: 7.5pt; color: rgba(200,208,220,0.4); text-transform: uppercase; letter-spacing: 1.5px; }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="page cover">
+  <div class="cover-border"></div>
+  <div class="cover-badge">Майстор на Приспособленията — Начало</div>
+  <h1 class="cover-title">Наръчник за<br><span>първите приспособления</span></h1>
+  <p class="cover-subtitle">Топ 10 приспособления, с които трябва да започне всяка домашна работилница</p>
+  <div class="cover-count">
+    <div class="count-box"><span class="num">10</span><span class="lbl">Шаблона</span></div>
+    <div class="count-box"><span class="num">↓</span><span class="lbl">Ниво: Начинаещ</span></div>
+    <div class="count-box"><span class="num">1</span><span class="lbl">Уикенд</span></div>
+  </div>
+  <p class="cover-footer">Майстор на Приспособленията · Начало · 2026</p>
+</div>
+
+<!-- PAGE 2: Jigs 1-5 -->
+<div class="page content-page">
+  <div class="page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 2</span></div>
+  <p class="section-label">Топ 10 приспособления — приоритет №1 до №5</p>
+  <div class="jig-card"><div class="jig-num">1</div><div class="jig-body"><div class="jig-name">Водеща лата за ъглова шлайф<span class="jig-en">Circular Saw Guide Rail</span></div><p class="jig-desc">Прав водач от МДФ или шперплат (12 mm × 50 mm × 1200 mm), прикрепен с тресчотки-скоби. Дава прав разрез с ръчна циркулярна трона — по-точен от фабричния упор. Незаменим за рязане на шперплат и МДФ листи.</p><div class="jig-tags"><span class="tag tag-g">Ниво: Начинаещ</span><span class="tag tag-b">30 мин.</span><span class="tag tag-t">МДФ 12 mm</span></div></div></div>
+  <div class="jig-card bl"><div class="jig-num b">2</div><div class="jig-body"><div class="jig-name">Ограничител за дължина<span class="jig-en">Stop Block</span></div><p class="jig-desc">Малък блок, закрепен за водача на трион или работна маса — спира материала на точно зададена дължина при повтарящи се разрези. Масив 40×40×60 mm + болт M6 с перка. 5 еднакви части без измерване.</p><div class="jig-tags"><span class="tag tag-g">Начинаещ</span><span class="tag tag-b">30 мин.</span><span class="tag tag-t">Масив + болт</span></div></div></div>
+  <div class="jig-card"><div class="jig-num">3</div><div class="jig-body"><div class="jig-name">Шаблон за дюбели<span class="jig-en">Doweling Jig</span></div><p class="jig-desc">Алуминиев или МДФ блок с направляващи отвори за сврели за дюбели (Ø6 или Ø8). Центрира перфектно при сглобяване на рамки. Правото влизане при пробиване е гарантирано. Нарезен лист: блок 100×50×25 mm + 2 втулки Ø8.</p><div class="jig-tags"><span class="tag tag-g">Начинаещ</span><span class="tag tag-b">1 ч.</span><span class="tag tag-t">Масив или Al</span></div></div></div>
+  <div class="jig-card bl"><div class="jig-num b">4</div><div class="jig-body"><div class="jig-name">Ъглова скоба<span class="jig-en">Corner Clamping Jig</span></div><p class="jig-desc">Два блока под 90° с шина — държи частите точно под прав ъгъл по време на залепване. МДФ 18 mm с проверен ъгъл с угломер. Може да се направят 4  броя — за цялата рамка наведнъж.</p><div class="jig-tags"><span class="tag tag-g">Начинаещ</span><span class="tag tag-b">1 ч.</span><span class="tag tag-t">МДФ 18 mm</span></div></div></div>
+  <div class="jig-card"><div class="jig-num">5</div><div class="jig-body"><div class="jig-name">Шейна за напречни разрези<span class="jig-en">Crosscut Sled</span></div><p class="jig-desc">Шейна за точни напречни разрези с масична или настолна циркулярна трона. МДФ 18 mm + алуминиев L-профил 25×25 mm за водач. Задължителна настройка под точно 90° с угломер.</p><div class="jig-tags"><span class="tag tag-g">Начинаещ+</span><span class="tag tag-b">3–4 ч.</span><span class="tag tag-t">МДФ 18 mm + Al</span></div></div></div>
+</div>
+
+<!-- PAGE 3: Jigs 6-10 -->
+<div class="page content-page">
+  <div class="page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 3</span></div>
+  <p class="section-label">Топ 10 приспособления — приоритет №6 до №10</p>
+  <div class="jig-card"><div class="jig-num">6</div><div class="jig-body"><div class="jig-name">Водещ блок за длето<span class="jig-en">Chisel Guide Block</span></div><p class="jig-desc">Малък твърд дървен блок с изфрезован канал под точно 90° — води длетото при пробиване на гнезда вертикално и хоризонтално. Масив бук 50×50×80 mm. Задържа правилния ъгъл при удар с чук.</p><div class="jig-tags"><span class="tag tag-g">Начинаещ</span><span class="tag tag-b">1 ч.</span><span class="tag tag-t">Масив бук</span></div></div></div>
+  <div class="jig-card bl"><div class="jig-num b">7</div><div class="jig-body"><div class="jig-name">Приспособление за конусни разрези<span class="jig-en">Taper Jig</span></div><p class="jig-desc">Регулируем шаблон за рязане на конусни крака с циркулярна трона. Алуминиев профил + шарнир + скала. Настрой ъгъла, задръж и режи всеки крак еднакво. За маси, столове и табуретки.</p><div class="jig-tags"><span class="tag tag-g">Начинаещ+</span><span class="tag tag-b">2 ч.</span><span class="tag tag-t">Алум. профил</span></div></div></div>
+  <div class="jig-card"><div class="jig-num">8</div><div class="jig-body"><div class="jig-name">Основна фрезоваща маса<span class="jig-en">Basic Router Table</span></div><p class="jig-desc">Прост плот с монтирана ръчна фреза от долу — превръща ръчната фреза в настолна. МДФ 25 mm плот + шина за упор + 4 крака 70×70 mm. Регулируем упор от МДФ.</p><div class="jig-tags"><span class="tag tag-g">Начинаещ+</span><span class="tag tag-b">6–8 ч.</span><span class="tag tag-t">МДФ 25 mm</span></div></div></div>
+  <div class="jig-card bl"><div class="jig-num b">9</div><div class="jig-body"><div class="jig-name">Приспособление за кръгове и дъги<span class="jig-en">Circle Jig / Trammel</span></div><p class="jig-desc">Пръчка с въртящ шарнир, монтирана на ръчна фреза или лобзик. Изрязва точни кръгове от 150 до 1200 mm диаметър. Шперплат 12 mm + болт M6 + пирон за шарнир. Лесен и точен.</p><div class="jig-tags"><span class="tag tag-g">Начинаещ</span><span class="tag tag-b">1 ч.</span><span class="tag tag-t">Шперплат 12 mm</span></div></div></div>
+  <div class="jig-card"><div class="jig-num">10</div><div class="jig-body"><div class="jig-name">Плоскостно приспособление за фрезоване<span class="jig-en">Router Sled / Flattening Sled</span></div><p class="jig-desc">Шейна, която изравнява плочи и слени плотове с ръчна фреза. Два успоредни релси + каретка. За изравняване на плотове за маси и рязане на нестандартни дебелини.</p><div class="jig-tags"><span class="tag tag-g">Начинаещ+</span><span class="tag tag-b">4–5 ч.</span><span class="tag tag-t">Масив + Al релси</span></div></div></div>
+  <div class="tip-box">Ред на изграждане: направи ги в реда по-горе (#1 → #10). Всяко следващо приспособление ще се ползва при изграждането на следващото.</div>
+</div>
+
+<!-- PAGE 4: CLOSING -->
+<div class="page closing-page page-last">
+  <div class="closing-border"></div>
+  <div class="closing-icon">🛠️</div>
+  <h2 class="closing-h1">Старт с<br><span>увереност</span></h2>
+  <p class="closing-p">Тези 10 приспособления са основата. С тях вече можеш да изпълниш 90% от плановете в „Майстор на Приспособленията". Следващата стъпка: избери план от основния сборник и го направи.</p>
+  <p class="closing-footer">Майстор на Приспособленията · Наръчник за начинаещи · 2026</p>
+</div>
+
+</body>
+</html>

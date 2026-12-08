@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<title>Мебелна работилница — 30 плана за домашна мебел</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap');
+@page { size: 210mm 297mm; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Montserrat', Arial, sans-serif; background: #F4EFE4; color: #16191C; font-size: 11pt; }
+:root { --dark: #14181C; --mid: #1E252C; --gold: #FFC21A; --blue: #5B9BFF; --paper: #F4EFE4; --light-text: #C8D0DC; }
+
+.page { page-break-after: always; width: 210mm; min-height: 297mm; padding: 0; display: flex; flex-direction: column; }
+.page-last { page-break-after: avoid; }
+
+/* COVER */
+.cover { background: var(--dark); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20mm; text-align: center; position: relative; }
+.cover-border { position: absolute; top: 10mm; left: 10mm; right: 10mm; bottom: 10mm; border: 2px solid rgba(255,194,26,0.3); border-radius: 8px; pointer-events: none; }
+.cover-badge { font-size: 8pt; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 12mm; font-weight: 700; }
+.cover-title { font-size: 32pt; font-weight: 900; color: white; line-height: 1.1; margin-bottom: 6mm; }
+.cover-title span { color: var(--gold); }
+.cover-subtitle { font-size: 11pt; color: var(--light-text); max-width: 120mm; line-height: 1.6; margin-bottom: 10mm; }
+.cover-count { display: flex; gap: 8mm; margin-top: 8mm; }
+.count-box { background: var(--mid); border: 2px solid rgba(255,194,26,0.3); border-radius: 8px; padding: 5mm 8mm; text-align: center; }
+.count-box .num { display: block; font-size: 22pt; font-weight: 900; color: var(--gold); }
+.count-box .lbl { display: block; font-size: 7.5pt; color: var(--light-text); text-transform: uppercase; letter-spacing: 1px; margin-top: 1mm; }
+.cover-footer { font-size: 7.5pt; color: rgba(200,208,220,0.4); text-transform: uppercase; letter-spacing: 1.5px; margin-top: 12mm; }
+
+/* INTRO PAGE */
+.intro-page { background: var(--paper); padding: 16mm 18mm; }
+.page-header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 4mm; border-bottom: 1px solid rgba(0,0,0,0.1); margin-bottom: 7mm; }
+.brand { font-size: 8pt; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: var(--dark); }
+.doc-title { font-size: 8pt; color: rgba(0,0,0,0.4); letter-spacing: 0.5px; }
+.intro-h1 { font-size: 20pt; font-weight: 900; color: var(--dark); margin-bottom: 3mm; line-height: 1.2; }
+.intro-h1 span { color: var(--gold); }
+.intro-lead { font-size: 10pt; color: #555; line-height: 1.6; margin-bottom: 6mm; }
+.intro-box { background: white; border-radius: 8px; padding: 5mm 7mm; border-left: 4px solid var(--gold); margin-bottom: 6mm; font-size: 9.5pt; color: #444; line-height: 1.5; }
+.toc-title { font-size: 10pt; font-weight: 800; color: var(--dark); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4mm; }
+.toc-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2mm; }
+.toc-item { font-size: 8.5pt; color: #444; padding: 2mm 3mm; background: white; border-radius: 4px; display: flex; align-items: center; gap: 2mm; }
+.toc-num { font-weight: 900; color: var(--gold); font-size: 9pt; min-width: 16pt; }
+
+/* JIGS PAGE */
+.jigs-page { background: var(--paper); padding: 12mm 15mm; }
+.jigs-page-header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 3mm; border-bottom: 1px solid rgba(0,0,0,0.1); margin-bottom: 5mm; font-size: 8pt; }
+.jigs-page-header .brand { font-weight: 800; letter-spacing: 1px; text-transform: uppercase; font-size: 8pt; }
+.jigs-page-header .pn { color: rgba(0,0,0,0.4); }
+.section-label { font-size: 7.5pt; letter-spacing: 1.5px; text-transform: uppercase; color: var(--blue); font-weight: 700; margin-bottom: 4mm; padding-bottom: 2mm; border-bottom: 1px solid rgba(91,155,255,0.2); }
+
+.plan-card { background: white; border-radius: 8px; padding: 5mm 7mm; margin-bottom: 4mm; border-left: 3px solid var(--gold); display: flex; gap: 5mm; align-items: flex-start; }
+.plan-card.blue-accent { border-left-color: var(--blue); }
+.plan-num { font-size: 16pt; font-weight: 900; color: var(--gold); min-width: 10mm; text-align: center; padding-top: 1mm; }
+.plan-num.blue-bg { color: var(--blue); }
+.plan-body { flex: 1; }
+.plan-name { font-size: 10pt; font-weight: 800; color: var(--dark); margin-bottom: 1mm; line-height: 1.3; }
+.plan-name .en { display: block; font-size: 8pt; font-weight: 400; color: rgba(0,0,0,0.4); letter-spacing: 0.3px; margin-top: 0.5mm; }
+.plan-desc { font-size: 9pt; color: #555; line-height: 1.5; margin-bottom: 2mm; }
+.plan-tags { display: flex; gap: 2mm; flex-wrap: wrap; }
+.tag { font-size: 7.5pt; padding: 2pt 6pt; border-radius: 4px; font-weight: 600; }
+.tag-diff { background: rgba(255,194,26,0.15); color: #7a5a00; }
+.tag-time { background: rgba(91,155,255,0.12); color: #1a4a99; }
+.tag-tools { background: rgba(76,175,125,0.12); color: #1a5a3a; }
+
+/* TOOLS PAGE */
+.tools-page { background: var(--dark); color: white; padding: 16mm 18mm; }
+.tools-page .page-header { border-bottom-color: rgba(255,194,26,0.3); }
+.tools-page .brand, .tools-page .doc-title { color: white; }
+.tools-h1 { font-size: 18pt; font-weight: 900; color: white; margin-bottom: 2mm; }
+.tools-h1 span { color: var(--gold); }
+.tools-lead { font-size: 9.5pt; color: var(--light-text); margin-bottom: 7mm; line-height: 1.5; }
+.tools-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin-bottom: 7mm; }
+.tool-block { background: var(--mid); border: 1px solid rgba(255,194,26,0.2); border-radius: 8px; padding: 5mm 6mm; }
+.tool-block h3 { font-size: 9pt; font-weight: 800; color: var(--gold); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 3mm; }
+.tool-block ul { list-style: none; padding: 0; }
+.tool-block ul li { font-size: 8.5pt; color: var(--light-text); padding: 1.5mm 0; border-bottom: 1px solid rgba(255,255,255,0.05); display: flex; justify-content: space-between; }
+.tool-block ul li:last-child { border-bottom: none; }
+.tool-block ul li span { color: white; font-weight: 600; }
+.wood-title { font-size: 10pt; font-weight: 800; color: var(--gold); margin-bottom: 3mm; }
+.wood-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm; }
+.wood-item { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); border-radius: 6px; padding: 3mm 4mm; font-size: 8.5pt; color: var(--light-text); text-align: center; }
+.wood-item strong { display: block; color: white; font-size: 9pt; margin-bottom: 1mm; }
+
+/* CLOSING */
+.closing-page { background: var(--dark); color: white; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20mm; text-align: center; position: relative; }
+.closing-border { position: absolute; top: 10mm; left: 10mm; right: 10mm; bottom: 10mm; border: 2px solid rgba(255,194,26,0.2); border-radius: 8px; pointer-events: none; }
+.closing-icon { font-size: 42pt; margin-bottom: 7mm; }
+.closing-h1 { font-size: 22pt; font-weight: 900; color: white; margin-bottom: 4mm; line-height: 1.2; }
+.closing-h1 span { color: var(--gold); }
+.closing-p { font-size: 10.5pt; color: var(--light-text); max-width: 130mm; line-height: 1.65; margin-bottom: 8mm; }
+.closing-steps { display: flex; gap: 6mm; margin-bottom: 10mm; }
+.closing-step { background: var(--mid); border: 2px solid rgba(255,194,26,0.3); border-radius: 10px; padding: 5mm 7mm; text-align: center; max-width: 50mm; }
+.closing-step .step-num { font-size: 18pt; font-weight: 900; color: var(--gold); display: block; margin-bottom: 2mm; }
+.closing-step p { font-size: 8.5pt; color: var(--light-text); line-height: 1.4; }
+.closing-footer { font-size: 7.5pt; color: rgba(200,208,220,0.4); text-transform: uppercase; letter-spacing: 1.5px; }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1: COVER -->
+<div class="page cover">
+  <div class="cover-border"></div>
+  <div class="cover-badge">Майстор на Приспособленията — Мебелна серия</div>
+  <h1 class="cover-title">Мебелна<br><span>работилница</span></h1>
+  <p class="cover-subtitle">30 плана за домашна мебел с точни размери, нарезни листове и стъпка по стъпка</p>
+  <div class="cover-count">
+    <div class="count-box"><span class="num">30</span><span class="lbl">Плана</span></div>
+    <div class="count-box"><span class="num">6</span><span class="lbl">Категории</span></div>
+    <div class="count-box"><span class="num">↑</span><span class="lbl">Ниво: Начинаещ+</span></div>
+  </div>
+  <p class="cover-footer">Майстор на Приспособленията · Мебелна серия · 2026</p>
+</div>
+
+<!-- PAGE 2: INTRO + TOC -->
+<div class="page intro-page">
+  <div class="page-header"><span class="brand">Майстор на Приспособленията</span><span class="doc-title">Мебелна работилница — 30 плана</span></div>
+  <h1 class="intro-h1">30 плана за <span>домашна мебел</span></h1>
+  <p class="intro-lead">Всеки план включва точни размери, нарезен лист и описание на стъпките. Нищо не е измислено — всичко е тествано в реална работилница.</p>
+  <div class="intro-box">Плановете са <strong>организирани в 6 категории</strong>: рафтове, маси, столове, гардероби, детски мебели и аксесоари. Започни с категорията, която ти е най-нужна.</div>
+  <p class="toc-title">Съдържание — 30 плана в 6 категории</p>
+  <div class="toc-grid">
+    <div class="toc-item"><span class="toc-num">1</span>Плаваща стенна рафтова полица</div>
+    <div class="toc-item"><span class="toc-num">2</span>Ъглова полица</div>
+    <div class="toc-item"><span class="toc-num">3</span>Свободностоящ стелаж</div>
+    <div class="toc-item"><span class="toc-num">4</span>Шкаф за обувки с пейка</div>
+    <div class="toc-item"><span class="toc-num">5</span>Скрито отделение под стълбите</div>
+    <div class="toc-item"><span class="toc-num">6</span>Трапезна маса</div>
+    <div class="toc-item"><span class="toc-num">7</span>Холна масичка</div>
+    <div class="toc-item"><span class="toc-num">8</span>Работна маса</div>
+    <div class="toc-item"><span class="toc-num">9</span>Сгъваема стенна маса</div>
+    <div class="toc-item"><span class="toc-num">10</span>Кухненски работен плот</div>
+    <div class="toc-item"><span class="toc-num">11</span>Трапезен стол Шейкър</div>
+    <div class="toc-item"><span class="toc-num">12</span>Градинска пейка</div>
+    <div class="toc-item"><span class="toc-num">13</span>Люлеещ се стол</div>
+    <div class="toc-item"><span class="toc-num">14</span>Сгъваема табуретка</div>
+    <div class="toc-item"><span class="toc-num">15</span>Пейка с място за съхранение</div>
+    <div class="toc-item"><span class="toc-num">16</span>Скрин 5 чекмеджета</div>
+    <div class="toc-item"><span class="toc-num">17</span>Нощно шкафче</div>
+    <div class="toc-item"><span class="toc-num">18</span>ТВ шкаф бюфет</div>
+    <div class="toc-item"><span class="toc-num">19</span>Шкафче за баня</div>
+    <div class="toc-item"><span class="toc-num">20</span>Гардероб с две крила</div>
+    <div class="toc-item"><span class="toc-num">21</span>Детско легло</div>
+    <div class="toc-item"><span class="toc-num">22</span>Игрална кухня</div>
+    <div class="toc-item"><span class="toc-num">23</span>Детска работна маса</div>
+    <div class="toc-item"><span class="toc-num">24</span>Висяща люлка</div>
+    <div class="toc-item"><span class="toc-num">25</span>Двустранна дъска</div>
+    <div class="toc-item"><span class="toc-num">26</span>Огледало с дървена рамка</div>
+    <div class="toc-item"><span class="toc-num">27</span>Голяма дъска за рязане</div>
+    <div class="toc-item"><span class="toc-num">28</span>Стойка за ножове</div>
+    <div class="toc-item"><span class="toc-num">29</span>Закачалка за коридор</div>
+    <div class="toc-item"><span class="toc-num">30</span>Повдигнат градински кашон</div>
+  </div>
+</div>
+
+<!-- PAGE 3: Plans 1–5 (Рафтове) -->
+<div class="page jigs-page">
+  <div class="jigs-page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 3</span></div>
+  <p class="section-label">Категория А — Рафтове и съхранение (планове 1–5)</p>
+  <div class="plan-card"><div class="plan-num">1</div><div class="plan-body"><div class="plan-name">Плаваща стенна рафтова полица<span class="en">Floating Wall Shelf</span></div><p class="plan-desc">Монтирана на стената рафтова полица без видими крепежи. Скрити метални носачи в дупли. Дębová или bukova дъска 25 mm, дължина 80–120 cm. Нарезен лист: 1 дъска + 2 носача + 4 болта M8.</p><div class="plan-tags"><span class="tag tag-tools">Ел. бормашина</span><span class="tag tag-diff">Начинаещ</span><span class="tag tag-time">2–3 ч.</span></div></div></div>
+  <div class="plan-card blue-accent"><div class="plan-num blue-bg">2</div><div class="plan-body"><div class="plan-name">Ъглова полица<span class="en">Corner Shelf</span></div><p class="plan-desc">Триъгълна полица за ъгъл на стая. Две нива, спойки 45°. Шперплат 18 mm или масив. Лесна за монтаж с L-профили. Нарезен лист: 2 триъгъл. табли + 1 гредичка + 2 L-профила.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр / Ел. трион</span><span class="tag tag-diff">Начинаещ</span><span class="tag tag-time">1–2 ч.</span></div></div></div>
+  <div class="plan-card"><div class="plan-num">3</div><div class="plan-body"><div class="plan-name">Свободностоящ стелаж<span class="en">Freestanding Bookcase</span></div><p class="plan-desc">Класически стелаж с 5 рафта, регулируемо разстояние. Шперплат 18 mm, 200×80 cm. Нарезен лист: 2 странички + 5 рафта + 1 гръб + перлени колчета за регулиране.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Бормашина</span><span class="tag tag-diff">Начинаещ+</span><span class="tag tag-time">4–6 ч.</span></div></div></div>
+  <div class="plan-card blue-accent"><div class="plan-num blue-bg">4</div><div class="plan-body"><div class="plan-name">Шкаф за обувки с пейка<span class="en">Shoe Cabinet with Bench</span></div><p class="plan-desc">Комбиниран шкаф за обувки и пейка за коридора. Два чекмеджета за обувки + тапицирана седалка. Масив бор, 100×45×50 cm. Нарезен лист: рамка + дъно + 2 чекм. + нос. за седалка.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Бормашина</span><span class="tag tag-diff">Среден</span><span class="tag tag-time">6–8 ч.</span></div></div></div>
+  <div class="plan-card"><div class="plan-num">5</div><div class="plan-body"><div class="plan-name">Скрито отделение под стълбите<span class="en">Under-Stair Storage</span></div><p class="plan-desc">Вградено място за съхранение в пространството под стълбите. Плъзгащи чекмеджета по наклон. МДФ 18 mm + лакировка. Нарезен лист: адаптиран по размера на стълбите.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Лобзик</span><span class="tag tag-diff">Среден+</span><span class="tag tag-time">8–12 ч.</span></div></div></div>
+</div>
+
+<!-- PAGE 4: Plans 6–10 (Маси) -->
+<div class="page jigs-page">
+  <div class="jigs-page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 4</span></div>
+  <p class="section-label">Категория Б — Маси (планове 6–10)</p>
+  <div class="plan-card"><div class="plan-num">6</div><div class="plan-body"><div class="plan-name">Трапезна маса<span class="en">Dining Table</span></div><p class="plan-desc">Класическа маса 180×90 cm за 6–8 човека. Масивни крака 70×70 mm, рамка от масив, плот от масив или шперплат. Нарезен лист: плот + 2 краткостр. + 2 дл. рамки + 4 крака + нак. ел.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Бормашина</span><span class="tag tag-diff">Среден</span><span class="tag tag-time">8–12 ч.</span></div></div></div>
+  <div class="plan-card blue-accent"><div class="plan-num blue-bg">7</div><div class="plan-body"><div class="plan-name">Холна масичка<span class="en">Coffee Table</span></div><p class="plan-desc">Правоъгълна холна масичка 100×55 cm. Четири конусни крака, долен рафт за съхранение. Масив бук или ясен. Нарезен лист: плот + долен рафт + 4 крака + 4 х-свр.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Лобзик</span><span class="tag tag-diff">Среден</span><span class="tag tag-time">5–7 ч.</span></div></div></div>
+  <div class="plan-card"><div class="plan-num">8</div><div class="plan-body"><div class="plan-name">Работна маса<span class="en">Work Desk</span></div><p class="plan-desc">Правоъгълна работна маса 120×60 cm с чекмедже. Стабилна рамка, лесен монтаж. Шперплат 18 mm или МДФ за плота + масивни крака. Нарезен лист: плот + рамка + 4 крака + 1 чекмедже.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Бормашина</span><span class="tag tag-diff">Среден</span><span class="tag tag-time">5–7 ч.</span></div></div></div>
+  <div class="plan-card blue-accent"><div class="plan-num blue-bg">9</div><div class="plan-body"><div class="plan-name">Сгъваема стенна маса<span class="en">Fold-Down Wall Table</span></div><p class="plan-desc">Маса, монтирана на стена и сгъваема нагоре. 60×45 cm разгъната. Идеална за малки помещения. Масив + 2 сгъваеми метални носача. Нарезен лист: плот + 1 носач-рамка.</p><div class="plan-tags"><span class="tag tag-tools">Ел. бормашина</span><span class="tag tag-diff">Начинаещ+</span><span class="tag tag-time">2–3 ч.</span></div></div></div>
+  <div class="plan-card"><div class="plan-num">10</div><div class="plan-body"><div class="plan-name">Кухненски работен плот<span class="en">Kitchen Worktop Extension</span></div><p class="plan-desc">Допълнителен кухненски плот на колела — за готвене и съхранение. 80×50 cm, 90 cm висок. Масив бук + 4 въртящи колела с спирачки. Нарезен лист: плот + рамка + 2 рафта + 4 колела.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Бормашина</span><span class="tag tag-diff">Среден</span><span class="tag tag-time">5–7 ч.</span></div></div></div>
+</div>
+
+<!-- PAGE 5: Plans 11–15 (Столове) -->
+<div class="page jigs-page">
+  <div class="jigs-page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 5</span></div>
+  <p class="section-label">Категория В — Столове и пейки (планове 11–15)</p>
+  <div class="plan-card"><div class="plan-num">11</div><div class="plan-body"><div class="plan-name">Трапезен стол Шейкър<span class="en">Shaker Dining Chair</span></div><p class="plan-desc">Класически стол в стил Шейкър. Прав гръб, конусни крака, плетена или дървена седалка. Масив бук. Нарезен лист: 4 крака + 3 подперки на гръб + 2 странични прагове + 1 предна + 1 седалка.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Лобзик</span><span class="tag tag-diff">Среден+</span><span class="tag tag-time">6–8 ч.</span></div></div></div>
+  <div class="plan-card blue-accent"><div class="plan-num blue-bg">12</div><div class="plan-body"><div class="plan-name">Градинска пейка<span class="en">Garden Bench</span></div><p class="plan-desc">Класическа градинска пейка 150 cm за 3 човека. Масив бор или лиственица — устойчиви на влага. Нарезен лист: 2 ноги + 2 хоризонт. + 3 ленти за седалка + 2 ленти за гръб + 2 подперки.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Бормашина</span><span class="tag tag-diff">Начинаещ+</span><span class="tag tag-time">4–6 ч.</span></div></div></div>
+  <div class="plan-card"><div class="plan-num">13</div><div class="plan-body"><div class="plan-name">Люлеещ се стол<span class="en">Rocking Chair</span></div><p class="plan-desc">Класически люлеещ се стол с извити шейни. Масив бук 40 mm за шейните, 25 mm за рамката. Изрязване по шаблон. Нарезен лист: 2 шейни + рамка от 8 ел. + седалка + гръб.</p><div class="plan-tags"><span class="tag tag-tools">Лобзик + Лентова шлайф</span><span class="tag tag-diff">Напреднал</span><span class="tag tag-time">12–16 ч.</span></div></div></div>
+  <div class="plan-card blue-accent"><div class="plan-num blue-bg">14</div><div class="plan-body"><div class="plan-name">Сгъваема табуретка<span class="en">Folding Stool</span></div><p class="plan-desc">Табуретка на кръстосани носачи — сгъва се напълно плоска. Масив бук 25 mm, болтове M10 с перки. Нарезен лист: 2 носача × 2 ел. + 3 ленти за седалка + 4 болта + 2 перки.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Бормашина</span><span class="tag tag-diff">Начинаещ</span><span class="tag tag-time">2–3 ч.</span></div></div></div>
+  <div class="plan-card"><div class="plan-num">15</div><div class="plan-body"><div class="plan-name">Пейка с място за съхранение<span class="en">Storage Bench</span></div><p class="plan-desc">Пейка с повдигащ се капак и място за съхранение вътре. 120×45×50 cm. Шперплат 18 mm + тапицирана седалка. Нарезен лист: кутия от 5 ел. + повдигащ се капак + 4 крака + панти.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Бормашина</span><span class="tag tag-diff">Среден</span><span class="tag tag-time">5–7 ч.</span></div></div></div>
+</div>
+
+<!-- PAGE 6: Plans 16–20 (Гардероби) -->
+<div class="page jigs-page">
+  <div class="jigs-page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 6</span></div>
+  <p class="section-label">Категория Г — Гардероби и скринове (планове 16–20)</p>
+  <div class="plan-card"><div class="plan-num">16</div><div class="plan-body"><div class="plan-name">Скрин 5 чекмеджета<span class="en">5-Drawer Dresser</span></div><p class="plan-desc">Класически скрин с 5 чекмеджета, 90×45×80 cm. Шперплат 18 mm за корпуса, масив за фасадите. Плъзгащи релси от метал. Нарезен лист: корпус + 5 чекмеджета + гръб + крачета.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Бормашина</span><span class="tag tag-diff">Среден+</span><span class="tag tag-time">12–16 ч.</span></div></div></div>
+  <div class="plan-card blue-accent"><div class="plan-num blue-bg">17</div><div class="plan-body"><div class="plan-name">Нощно шкафче<span class="en">Nightstand</span></div><p class="plan-desc">Компактно нощно шкафче 50×40×55 cm с 1 чекмедже и долна рафтова ниша. Масив или шперплат 18 mm. Нарезен лист: 2 странички + плот + дъно + 1 чекмедже + 1 рафт + 4 крачета.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Бормашина</span><span class="tag tag-diff">Начинаещ+</span><span class="tag tag-time">4–5 ч.</span></div></div></div>
+  <div class="plan-card"><div class="plan-num">18</div><div class="plan-body"><div class="plan-name">ТВ шкаф бюфет<span class="en">TV Stand / Sideboard</span></div><p class="plan-desc">Нисък шкаф за ТВ 150×45×55 cm с 2 врати и 2 отделения. Шперплат 18 mm + масивни врати. Нарезен лист: корпус + 2 врати + 2 вер. прегр. + 1 хор. рафт + 4 крака + 2 магн. закопч.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Бормашина</span><span class="tag tag-diff">Среден</span><span class="tag tag-time">8–10 ч.</span></div></div></div>
+  <div class="plan-card blue-accent"><div class="plan-num blue-bg">19</div><div class="plan-body"><div class="plan-name">Шкафче за баня<span class="en">Bathroom Cabinet</span></div><p class="plan-desc">Монтирано на стена шкафче за баня 50×20×60 cm с 1 врата. МДФ лакирано или влагоустойчив шперплат. Нарезен лист: 2 странички + плот + дъно + 2 рафта + 1 врата + 2 панти.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Бормашина</span><span class="tag tag-diff">Начинаещ+</span><span class="tag tag-time">3–5 ч.</span></div></div></div>
+  <div class="plan-card"><div class="plan-num">20</div><div class="plan-body"><div class="plan-name">Гардероб с две крила<span class="en">2-Door Wardrobe</span></div><p class="plan-desc">Гардероб 100×55×200 cm с 2 врати, рейл и 2 рафта. Шперплат 18 mm + масивни врати. Нарезен лист: 2 странички + плот + дъно + 2 врати + 1 хор. рафт + 2 рафта + гръб.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Бормашина</span><span class="tag tag-diff">Напреднал</span><span class="tag tag-time">16–24 ч.</span></div></div></div>
+</div>
+
+<!-- PAGE 7: Plans 21–25 (Детски) -->
+<div class="page jigs-page">
+  <div class="jigs-page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 7</span></div>
+  <p class="section-label">Категория Д — Детски мебели (планове 21–25)</p>
+  <div class="plan-card"><div class="plan-num">21</div><div class="plan-body"><div class="plan-name">Детско легло<span class="en">Children's Bed</span></div><p class="plan-desc">Детско легло 90×200 cm с боковини за безопасност. Масив бор 25 mm. Без пирони — само болтове. Нарезен лист: 2 странички + 2 греди + 5 ребра за дъно + 2 боковини + 4 крака.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Бормашина</span><span class="tag tag-diff">Среден</span><span class="tag tag-time">8–12 ч.</span></div></div></div>
+  <div class="plan-card blue-accent"><div class="plan-num blue-bg">22</div><div class="plan-body"><div class="plan-name">Игрална кухня<span class="en">Play Kitchen</span></div><p class="plan-desc">Детска игрална кухня 60×30×80 cm с мивка, котлон и врати. МДФ 18 mm + нетоксична боя. Нарезен лист: корпус + 2 врати + плот + гръб + мивка + котлон (вградени кръгове).</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Лобзик</span><span class="tag tag-diff">Среден</span><span class="tag tag-time">8–12 ч.</span></div></div></div>
+  <div class="plan-card"><div class="plan-num">23</div><div class="plan-body"><div class="plan-name">Детска работна маса<span class="en">Children's Desk</span></div><p class="plan-desc">Регулируема по височина работна маса 80×55 cm за деца 6–14 г. МДФ + метални регулируеми крака. Нарезен лист: плот + 1 рафт + 4 крака (с накрайници) + 1 чекмедже.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Бормашина</span><span class="tag tag-diff">Начинаещ+</span><span class="tag tag-time">4–6 ч.</span></div></div></div>
+  <div class="plan-card blue-accent"><div class="plan-num blue-bg">24</div><div class="plan-body"><div class="plan-name">Висяща люлка<span class="en">Hanging Swing</span></div><p class="plan-desc">Дървена висяща люлка за деца 3–10 г. Масив бук 40 mm за седалката, въже 10 mm. Нарезен лист: 1 седалка + 4 накрайника + 2 въжета × 2 м + 2 крепежа за таван.</p><div class="plan-tags"><span class="tag tag-tools">Лентова шлайф + Бормашина</span><span class="tag tag-diff">Начинаещ</span><span class="tag tag-time">1–2 ч.</span></div></div></div>
+  <div class="plan-card"><div class="plan-num">25</div><div class="plan-body"><div class="plan-name">Двустранна дъска<span class="en">Double-Sided Chalkboard</span></div><p class="plan-desc">Двустранна дъска — магнитна от едната страна, тебеширена от другата. МДФ 18 mm с боя и рамка от масив. Нарезен лист: 1 плоча МДФ + 4 рамки + 2 краки.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Лобзик</span><span class="tag tag-diff">Начинаещ</span><span class="tag tag-time">2–3 ч.</span></div></div></div>
+</div>
+
+<!-- PAGE 8: Plans 26–30 (Аксесоари) -->
+<div class="page jigs-page">
+  <div class="jigs-page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 8</span></div>
+  <p class="section-label">Категория Е — Аксесоари за дома (планове 26–30)</p>
+  <div class="plan-card"><div class="plan-num">26</div><div class="plan-body"><div class="plan-name">Огледало с дървена рамка<span class="en">Mirror in Wooden Frame</span></div><p class="plan-desc">Правоъгълна рамка 60×80 cm за огледало. Масив дъб 50×20 mm профил. Ъглови спойки 45°. Нарезен лист: 4 рамки (2 ×74 cm + 2 ×54 cm) + задна таблица от шперплат + 4 ъглови скоби.</p><div class="plan-tags"><span class="tag tag-tools">Покосов трион</span><span class="tag tag-diff">Начинаещ+</span><span class="tag tag-time">2–3 ч.</span></div></div></div>
+  <div class="plan-card blue-accent"><div class="plan-num blue-bg">27</div><div class="plan-body"><div class="plan-name">Голяма дъска за рязане<span class="en">Large Cutting Board</span></div><p class="plan-desc">Голяма кухненска дъска 45×30 cm с накрайник за улей. Масив бук или акация. Слепване на ивички с дялово лепило. Нарезен лист: 5–7 ивички 300×45 mm + ул. накрайник.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Плоска шлайф</span><span class="tag tag-diff">Среден</span><span class="tag tag-time">3–5 ч.</span></div></div></div>
+  <div class="plan-card"><div class="plan-num">28</div><div class="plan-body"><div class="plan-name">Стойка за ножове<span class="en">Knife Block</span></div><p class="plan-desc">Магнитна стойка за ножове 30×5 cm, монтирана на стена. Масив орех + 2 неодимови магнита. Нарезен лист: 1 блок 300×50×20 mm + 2 магнита + 2 крепежа.</p><div class="plan-tags"><span class="tag tag-tools">Лентова шлайф</span><span class="tag tag-diff">Начинаещ</span><span class="tag tag-time">1 ч.</span></div></div></div>
+  <div class="plan-card blue-accent"><div class="plan-num blue-bg">29</div><div class="plan-body"><div class="plan-name">Закачалка за коридор<span class="en">Hallway Coat Rack</span></div><p class="plan-desc">Монтирана на стена закачалка с 5 куки и 1 рафт за ключове. Масив бук 180×20 cm. Нарезен лист: 1 дъска 1800×120×20 mm + 5 куки шейкър + 1 мини-рафт 300×80 mm + крепежи.</p><div class="plan-tags"><span class="tag tag-tools">Ел. бормашина</span><span class="tag tag-diff">Начинаещ</span><span class="tag tag-time">1–2 ч.</span></div></div></div>
+  <div class="plan-card"><div class="plan-num">30</div><div class="plan-body"><div class="plan-name">Повдигнат градински кашон<span class="en">Raised Garden Bed</span></div><p class="plan-desc">Повдигнат кашон за зеленчуци 120×60×35 cm. Масив лиственица или бор. Без лепило, само дюбели и болтове. Нарезен лист: 4 страни + 2 греди за основа + 4 крака + диагон. укрепление.</p><div class="plan-tags"><span class="tag tag-tools">Циркуляр + Бормашина</span><span class="tag tag-diff">Начинаещ</span><span class="tag tag-time">3–4 ч.</span></div></div></div>
+</div>
+
+<!-- PAGE 9: TOOLS -->
+<div class="page tools-page">
+  <div class="page-header"><span class="brand">Майстор на Приспособленията</span><span class="doc-title">Мебелна работилница — Инструменти</span></div>
+  <h2 class="tools-h1">Инструменти и <span>материали</span></h2>
+  <p class="tools-lead">Препоръчани инструменти за работа по плановете в тази серия. Не се изисква пълна работилница — повечето планове могат да се изпълнят с ръчна циркулярна трона и бормашина.</p>
+  <div class="tools-grid">
+    <div class="tool-block"><h3>Режещи инструменти</h3><ul>
+      <li>Ел. ръчна циркулярна трона <span>165 mm диск</span></li>
+      <li>Лобзик <span>60 mm дълбочина</span></li>
+      <li>Покосов трион <span>за ъгли 45°</span></li>
+      <li>Масична циркулярна трона <span>опционална</span></li>
+      <li>Ел. трион с водеща лата <span>препоръчително</span></li>
+    </ul></div>
+    <div class="tool-block"><h3>Монтажни инструменти</h3><ul>
+      <li>Акумулаторна бормашина <span>18 V, 13 mm</span></li>
+      <li>Шлайф-машина <span>115 mm диск</span></li>
+      <li>Нивелир <span>60 cm</span></li>
+      <li>Комбиниран ъгълник <span>300 mm</span></li>
+      <li>Измерителна лента <span>5 m</span></li>
+    </ul></div>
+    <div class="tool-block"><h3>Крепежни материали</h3><ul>
+      <li>Шурупи за дърво <span>3×25, 3.5×35, 4×50</span></li>
+      <li>Евро-болтове <span>M6×70 mm</span></li>
+      <li>Дюбели за дърво <span>Ø 8 mm</span></li>
+      <li>Дялово лепило <span>D3 клас</span></li>
+      <li>Метални ъгли и L-профили <span>асорти</span></li>
+    </ul></div>
+    <div class="tool-block"><h3>Материали за повърхност</h3><ul>
+      <li>Шкурка <span>P80, P120, P180, P240</span></li>
+      <li>Масло за дърво <span>бук/дъб/орех</span></li>
+      <li>Алкиден лак <span>мат или сатен</span></li>
+      <li>Восък за дърво <span>за финиш</span></li>
+      <li>Шпакловка за дърво <span>за запълване</span></li>
+    </ul></div>
+  </div>
+  <p class="wood-title">Препоръчани видове дървесина по категория</p>
+  <div class="wood-grid">
+    <div class="wood-item"><strong>Бук</strong>Идеален за маси, столове и работни плотове</div>
+    <div class="wood-item"><strong>Бор</strong>Евтин и лесен — за детски мебели и рафтове</div>
+    <div class="wood-item"><strong>Лиственица</strong>Влагоустойчив — за градинска мебел</div>
+    <div class="wood-item"><strong>Шперплат 18 mm</strong>За корпуси на скринове и гардероби</div>
+    <div class="wood-item"><strong>МДФ</strong>За гладки повърхности и боядисване</div>
+    <div class="wood-item"><strong>Дъб / Ясен</strong>За представителна мебел с дълъг живот</div>
+  </div>
+</div>
+
+<!-- PAGE 10: CLOSING -->
+<div class="page closing-page page-last">
+  <div class="closing-border"></div>
+  <div class="closing-icon">🪑</div>
+  <h2 class="closing-h1">Мебел, направена<br><span>от теб</span></h2>
+  <p class="closing-p">Всеки от тези 30 плана е проектиран така, че да можеш да го изпълниш с базова работилница. Не е нужно да правиш всичко наведнъж — избери един план и го завърши преди да минеш към следващия.</p>
+  <div class="closing-steps">
+    <div class="closing-step"><span class="step-num">1</span><p>Избери плана, от който имаш нужда днес</p></div>
+    <div class="closing-step"><span class="step-num">2</span><p>Пригответе нарезния лист и материалите</p></div>
+    <div class="closing-step"><span class="step-num">3</span><p>Строй стъпка по стъпка — не се бързи</p></div>
+  </div>
+  <p class="closing-footer">Майстор на Приспособленията · Мебелна серия · maistornaprisposobleniata.bg</p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<title>Наръчник за повърхностна обработка — финиш и защита</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap');
+@page { size: 210mm 297mm; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Montserrat', Arial, sans-serif; background: #F4EFE4; color: #16191C; font-size: 11pt; }
+:root { --dark: #14181C; --mid: #1E252C; --gold: #FFC21A; --blue: #5B9BFF; --paper: #F4EFE4; --green: #3DAA6A; --light-text: #C8D0DC; }
+.page { page-break-after: always; width: 210mm; min-height: 297mm; padding: 0; display: flex; flex-direction: column; }
+.page-last { page-break-after: avoid; }
+.cover { background: var(--dark); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20mm; text-align: center; position: relative; }
+.cover-border { position: absolute; top: 10mm; left: 10mm; right: 10mm; bottom: 10mm; border: 2px solid rgba(255,194,26,0.3); border-radius: 8px; pointer-events: none; }
+.cover-badge { font-size: 8pt; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 12mm; font-weight: 700; }
+.cover-title { font-size: 28pt; font-weight: 900; color: white; line-height: 1.1; margin-bottom: 6mm; }
+.cover-title span { color: var(--gold); }
+.cover-subtitle { font-size: 11pt; color: var(--light-text); max-width: 120mm; line-height: 1.6; margin-bottom: 10mm; }
+.cover-count { display: flex; gap: 8mm; margin-top: 8mm; }
+.count-box { background: var(--mid); border: 2px solid rgba(255,194,26,0.3); border-radius: 8px; padding: 5mm 8mm; text-align: center; }
+.count-box .num { display: block; font-size: 20pt; font-weight: 900; color: var(--gold); }
+.count-box .lbl { display: block; font-size: 7.5pt; color: var(--light-text); text-transform: uppercase; letter-spacing: 1px; margin-top: 1mm; }
+.cover-footer { font-size: 7.5pt; color: rgba(200,208,220,0.4); text-transform: uppercase; letter-spacing: 1.5px; margin-top: 12mm; }
+.content-page { background: var(--paper); padding: 13mm 15mm; }
+.page-header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 3mm; border-bottom: 1px solid rgba(0,0,0,0.1); margin-bottom: 6mm; font-size: 8pt; }
+.brand { font-weight: 800; letter-spacing: 1px; text-transform: uppercase; font-size: 8pt; }
+.pn { color: rgba(0,0,0,0.4); }
+.section-label { font-size: 7.5pt; letter-spacing: 1.5px; text-transform: uppercase; color: var(--blue); font-weight: 700; margin-bottom: 5mm; padding-bottom: 2mm; border-bottom: 1px solid rgba(91,155,255,0.2); }
+.section-label.green { color: var(--green); border-color: rgba(61,170,106,0.2); }
+.h1 { font-size: 18pt; font-weight: 900; color: var(--dark); margin-bottom: 3mm; line-height: 1.2; }
+.h1 span { color: var(--gold); }
+.lead { font-size: 10pt; color: #555; line-height: 1.6; margin-bottom: 5mm; }
+.tip-box { background: white; border-radius: 8px; padding: 4mm 6mm; border-left: 4px solid var(--gold); margin-bottom: 4mm; font-size: 9pt; color: #444; line-height: 1.5; }
+.tip-box.blue { border-left-color: var(--blue); }
+.tip-box.green { border-left-color: var(--green); }
+.technique-card { background: white; border-radius: 8px; padding: 5mm 6mm; margin-bottom: 4mm; border-left: 3px solid var(--gold); display: flex; gap: 4mm; }
+.technique-card.blue-left { border-left-color: var(--blue); }
+.technique-card.green-left { border-left-color: var(--green); }
+.tc-num { font-size: 15pt; font-weight: 900; color: var(--gold); min-width: 9mm; text-align: center; padding-top: 1mm; }
+.tc-num.b { color: var(--blue); }
+.tc-num.g { color: var(--green); }
+.tc-body { flex: 1; }
+.tc-name { font-size: 10pt; font-weight: 800; color: var(--dark); margin-bottom: 1mm; line-height: 1.3; }
+.tc-en { display: block; font-size: 8pt; font-weight: 400; color: rgba(0,0,0,0.4); letter-spacing: 0.3px; }
+.tc-desc { font-size: 9pt; color: #555; line-height: 1.5; margin-bottom: 2mm; }
+.tc-tags { display: flex; gap: 2mm; flex-wrap: wrap; }
+.tag { font-size: 7.5pt; padding: 2pt 6pt; border-radius: 4px; font-weight: 600; }
+.tag-y { background: rgba(255,194,26,0.15); color: #7a5a00; }
+.tag-b { background: rgba(91,155,255,0.12); color: #1a4a99; }
+.tag-g { background: rgba(61,170,106,0.12); color: #1a5a3a; }
+.table-wrap { background: white; border-radius: 8px; overflow: hidden; margin-bottom: 5mm; }
+.table-wrap table { width: 100%; border-collapse: collapse; font-size: 8.5pt; }
+.table-wrap th { background: var(--dark); color: white; padding: 2.5mm 3mm; text-align: left; font-weight: 700; font-size: 8pt; }
+.table-wrap td { padding: 2mm 3mm; border-bottom: 1px solid rgba(0,0,0,0.06); color: #444; vertical-align: top; }
+.table-wrap tr:last-child td { border-bottom: none; }
+.table-wrap tr:nth-child(even) td { background: rgba(0,0,0,0.02); }
+.dark-page { background: var(--dark); color: white; padding: 16mm 18mm; }
+.dark-page .page-header .brand, .dark-page .page-header .pn { color: rgba(200,208,220,0.6); }
+.dark-page .page-header { border-color: rgba(255,255,255,0.1); }
+.dark-page .h1 { color: white; }
+.dark-page .section-label { color: var(--gold); border-color: rgba(255,194,26,0.2); }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+.dark-block { background: var(--mid); border: 1px solid rgba(255,194,26,0.2); border-radius: 8px; padding: 5mm 6mm; }
+.dark-block h3 { font-size: 9pt; font-weight: 800; color: var(--gold); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 3mm; }
+.dark-block ul { list-style: none; padding: 0; }
+.dark-block li { font-size: 8.5pt; color: var(--light-text); padding: 1.5mm 0; border-bottom: 1px solid rgba(255,255,255,0.05); display: flex; justify-content: space-between; align-items: center; }
+.dark-block li:last-child { border-bottom: none; }
+.dark-block li span { color: white; font-weight: 600; font-size: 8pt; text-align: right; max-width: 55%; }
+.closing-page { background: var(--dark); color: white; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20mm; text-align: center; position: relative; }
+.closing-border { position: absolute; top: 10mm; left: 10mm; right: 10mm; bottom: 10mm; border: 2px solid rgba(255,194,26,0.2); border-radius: 8px; pointer-events: none; }
+.closing-icon { font-size: 42pt; margin-bottom: 7mm; }
+.closing-h1 { font-size: 22pt; font-weight: 900; color: white; margin-bottom: 4mm; line-height: 1.2; }
+.closing-h1 span { color: var(--gold); }
+.closing-p { font-size: 10.5pt; color: var(--light-text); max-width: 130mm; line-height: 1.65; margin-bottom: 10mm; }
+.closing-footer { font-size: 7.5pt; color: rgba(200,208,220,0.4); text-transform: uppercase; letter-spacing: 1.5px; }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1: COVER -->
+<div class="page cover">
+  <div class="cover-border"></div>
+  <div class="cover-badge">Майстор на Приспособленията — Обработка</div>
+  <h1 class="cover-title">Наръчник за<br><span>повърхностна обработка</span></h1>
+  <p class="cover-subtitle">Финиш, защита и оцветяване на дърво — от шкуриране до последния слой лак</p>
+  <div class="cover-count">
+    <div class="count-box"><span class="num">5</span><span class="lbl">Метода</span></div>
+    <div class="count-box"><span class="num">3</span><span class="lbl">Нива</span></div>
+    <div class="count-box"><span class="num">∞</span><span class="lbl">Дълготрайност</span></div>
+  </div>
+  <p class="cover-footer">Майстор на Приспособленията · Обработка · 2026</p>
+</div>
+
+<!-- PAGE 2: INTRO + PREP -->
+<div class="page content-page">
+  <div class="page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 2</span></div>
+  <p class="section-label">Въведение</p>
+  <h2 class="h1">Защо повърхностната<br><span>обработка е важна</span></h2>
+  <p class="lead">Финишът не е само козметика — той е защитата на дървото срещу влага, мръсотия, UV-лъчи и механична износване. Добре обработена повърхност удвоява живота на парчето.</p>
+  <div class="tip-box">Правилото: <strong>80% от крайния вид идва от подготовката, само 20% от самия финиш.</strong> Ако шкурирането не е добро, никой лак няма да го скрие.</div>
+
+  <p class="section-label" style="margin-top:5mm">Подготовка на повърхността</p>
+  <div class="technique-card"><div class="tc-num">1</div><div class="tc-body"><div class="tc-name">Шкуриране на ръка</div><p class="tc-desc">Започни с P80 за грапаво дърво, след това P120 → P150 → P180 → P220. Движи се САМО по посока на влакното — напречните драскотини остават видими под финиша.</p><div class="tc-tags"><span class="tag tag-y">Задължително</span><span class="tag tag-b">Всички видове</span></div></div></div>
+  <div class="technique-card blue-left"><div class="tc-num b">2</div><div class="tc-body"><div class="tc-name">Машинно шкуриране</div><p class="tc-desc">Ексцентрик-шлайфмашина за широки повърхности. Завършвай винаги на ръка с P220 за да заличиш кръговите следи от машината. Не натискай — машината работи сама.</p><div class="tc-tags"><span class="tag tag-b">По-бързо</span><span class="tag tag-y">P220 на ръка накрая</span></div></div></div>
+  <div class="technique-card green-left"><div class="tc-num g">3</div><div class="tc-body"><div class="tc-name">Навлажняване преди последния слой</div><p class="tc-desc">След P180, намокри дървото с вода. Влакното ще се вдигне. Оставете да изсъхне. Шкурирай леко с P220 — тогава финишът ще е гладък като стъкло.</p><div class="tc-tags"><span class="tag tag-g">Про-техника</span><span class="tag tag-b">Мебели + рафтове</span></div></div></div>
+  <div class="technique-card"><div class="tc-num">4</div><div class="tc-body"><div class="tc-name">Почистване преди финиш</div><p class="tc-desc">Прах и мазнина разрушават финиша. Мини с четка за прах, след това с парцал, навлажнен с уайт-спирит (или без за водоразтворим финиш). Работи след изсъхване — мин. 15 мин.</p><div class="tc-tags"><span class="tag tag-y">Задължително</span></div></div></div>
+</div>
+
+<!-- PAGE 3: FINISH TYPES -->
+<div class="page content-page">
+  <div class="page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 3</span></div>
+  <p class="section-label">5-те основни вида финиш</p>
+  <div class="technique-card"><div class="tc-num">А</div><div class="tc-body"><div class="tc-name">Масло за дърво<span class="tc-en">Wood Oil / Danish Oil</span></div><p class="tc-desc">Прониква в дървото. Не образува повърхностен слой. Лесно за нанасяне, лесно за ремонт. Не е водоустойчиво. Идеално за интериорна мебел, дъски за рязане, кухненски повърхности.</p><div class="tc-tags"><span class="tag tag-g">Лесно</span><span class="tag tag-b">2–3 слоя × 24ч</span><span class="tag tag-y">Масив само</span></div></div></div>
+  <div class="technique-card blue-left"><div class="tc-num b">Б</div><div class="tc-body"><div class="tc-name">Алкиден лак (нитро/полиуретан)<span class="tc-en">Varnish / Lacquer</span></div><p class="tc-desc">Образува твърд защитен слой. Добра защита срещу вода и износване. Нанася се с четка или спрей. Мат, сатен или гланц. За подове, столове и маси — повишена устойчивост.</p><div class="tc-tags"><span class="tag tag-y">Среден</span><span class="tag tag-b">3–4 слоя × 4–8ч</span><span class="tag tag-g">Масив + шперплат</span></div></div></div>
+  <div class="technique-card green-left"><div class="tc-num g">В</div><div class="tc-body"><div class="tc-name">Восък<span class="tc-en">Wood Wax</span></div><p class="tc-desc">Мек финиш, красив блясък. Не е водоустойчив. Нанася се след масло за двоен ефект. За декоративни предмети и антикварна мебел. Лесен ремонт — само нов слой восък.</p><div class="tc-tags"><span class="tag tag-g">Лесно</span><span class="tag tag-b">1–2 слоя</span></div></div></div>
+  <div class="technique-card"><div class="tc-num">Г</div><div class="tc-body"><div class="tc-name">Shellac (шеллак)<span class="tc-en">Shellac</span></div><p class="tc-desc">Натурален финиш на алкохолна основа. Дава топъл кехлибарен цвят. Бърз — 1ч между слоевете. Не е водоустойчив, но се ремонтира лесно. За антикварна мебел и рамки.</p><div class="tc-tags"><span class="tag tag-y">Среден</span><span class="tag tag-b">3–5 слоя × 1ч</span></div></div></div>
+  <div class="technique-card blue-left"><div class="tc-num b">Д</div><div class="tc-body"><div class="tc-name">Боя (латекс или алкид)<span class="tc-en">Paint</span></div><p class="tc-desc">Пълно покритие на дървото. Скрива несъвършенствата. Задължителен грунд преди боята. МДФ абсорбира — 2 слоя грунд. Масив се движи — гъвкав латекс е по-добър от алкид за масив.</p><div class="tc-tags"><span class="tag tag-g">МДФ — идеал</span><span class="tag tag-y">Грунд задължителен</span></div></div></div>
+</div>
+
+<!-- PAGE 4: TECHNIQUES TABLE -->
+<div class="page content-page">
+  <div class="page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 4</span></div>
+  <p class="section-label">Таблица за сравнение на финишите</p>
+  <div class="table-wrap">
+    <table>
+      <tr><th>Финиш</th><th>Защита</th><th>Лесно</th><th>Ремонт</th><th>За какво</th></tr>
+      <tr><td>Масло</td><td>⭐⭐</td><td>⭐⭐⭐</td><td>⭐⭐⭐</td><td>Маси, дъски, кухни</td></tr>
+      <tr><td>Алк. лак</td><td>⭐⭐⭐</td><td>⭐⭐</td><td>⭐</td><td>Подове, столове, маси</td></tr>
+      <tr><td>Восък</td><td>⭐</td><td>⭐⭐⭐</td><td>⭐⭐⭐</td><td>Декор, антикварни</td></tr>
+      <tr><td>Шеллак</td><td>⭐⭐</td><td>⭐⭐</td><td>⭐⭐⭐</td><td>Рамки, детайли</td></tr>
+      <tr><td>Боя</td><td>⭐⭐⭐</td><td>⭐⭐</td><td>⭐⭐</td><td>МДФ, детски мебели</td></tr>
+    </table>
+  </div>
+
+  <p class="section-label green">Оцветяване на дървото</p>
+  <h2 class="h1" style="font-size:14pt">Морилка, тонировка<br><span>и пигменти</span></h2>
+  <div class="technique-card"><div class="tc-num">1</div><div class="tc-body"><div class="tc-name">Водна морилка</div><p class="tc-desc">Вдига влакното. Наноси, изсъши, шкурирай леко с P220, след това финиш. Равномерен цвят. Пробвай на отрязък от същото дърво преди основното парче.</p><div class="tc-tags"><span class="tag tag-g">Водна база</span><span class="tag tag-b">Шкурирай след</span></div></div></div>
+  <div class="technique-card blue-left"><div class="tc-num b">2</div><div class="tc-body"><div class="tc-name">Алкохолна/маслена морилка</div><p class="tc-desc">Не вдига влакното — по-лесно за наносяне. Алкохолната изсъхва за минути, маслената — за часове. Маслената дава по-равномерен тон върху гъсто влакно.</p><div class="tc-tags"><span class="tag tag-y">Масло = равномерно</span><span class="tag tag-b">Алкохол = бързо</span></div></div></div>
+  <div class="technique-card green-left"><div class="tc-num g">3</div><div class="tc-body"><div class="tc-name">Bleach / Избелване</div><p class="tc-desc">Щавелна киселина за дъб. Двукомпонентен избелвач A+B за почти всяко дърво. Неутрализирай с оцет и вода след употреба. Ползвай маска и ръкавици.</p><div class="tc-tags"><span class="tag tag-g">Дъб: щавелна кис.</span><span class="tag tag-y">Ръкавици задлж.</span></div></div></div>
+
+  <div class="tip-box blue" style="margin-top:4mm">Правило за морилка и шперплат: водна морилка прави краищата много по-тъмни от повърхността (ендовите пори абсорбират повече). Нанеси слой разредено PVA на краищата преди морилката.</div>
+</div>
+
+<!-- PAGE 5: APPLICATION TIPS -->
+<div class="page dark-page">
+  <div class="page-header"><span class="brand" style="color:white">Майстор на Приспособленията</span><span class="pn">стр. 5</span></div>
+  <p class="section-label">Нанасяне и инструменти</p>
+  <h2 class="h1">Четка, спрей<br><span>или парцал</span></h2>
+  <p class="lead" style="color:var(--light-text)">Изборът на инструмент влияе повече на крайния вид, отколкото качеството на финиша.</p>
+  <div class="two-col">
+    <div class="dark-block"><h3>Четка с естествен косъм</h3><ul>
+      <li>Най-добра за <span>маслена основа</span></li>
+      <li>Четка плоска <span>50–75 mm</span></li>
+      <li>Почисти веднага <span>с уайт-спирит</span></li>
+      <li>Топ техника <span>по посока на влакното</span></li>
+      <li>Избягвай <span>при водна основа</span></li>
+    </ul></div>
+    <div class="dark-block"><h3>Четка с синтетичен косъм</h3><ul>
+      <li>Най-добра за <span>водна основа</span></li>
+      <li>Не абсорбира вода <span>= равномерно</span></li>
+      <li>Почисти с <span>вода и сапун</span></li>
+      <li>Работи бързо — <span>сухи краища</span></li>
+      <li>За боя <span>идеална</span></li>
+    </ul></div>
+    <div class="dark-block"><h3>Парцал / тампон</h3><ul>
+      <li>Масло и восък <span>само с парцал</span></li>
+      <li>Кръгови движения <span>за морилка</span></li>
+      <li>Шеллак — тампон <span>от вълна</span></li>
+      <li>Нанасяй малко <span>за по-равно</span></li>
+      <li>Изхвърляй след <span>изсъхване</span></li>
+    </ul></div>
+    <div class="dark-block"><h3>Спрей (аерозол/ПП)</h3><ul>
+      <li>Най-равномерен <span>завършен вид</span></li>
+      <li>Разстояние <span>20–30 cm</span></li>
+      <li>Слоеве тънки <span>= без потичане</span></li>
+      <li>Шкурирай между <span>слоевете P320</span></li>
+      <li>Добра вентилация <span>задължителна</span></li>
+    </ul></div>
+  </div>
+  <div class="tip-box" style="margin-top:5mm; background:rgba(255,194,26,0.1); border-color:var(--gold); color:var(--light-text)">Шкуриране между слоевете: след всеки слой лак (не масло), изчакай да изсъхне напълно и шкурирай леко с P320 или P400 Scotch-Brite pad. Маха праховите частици и дава по-добра адхезия на следващия слой.</div>
+</div>
+
+<!-- PAGE 6: REPAIRS -->
+<div class="page content-page">
+  <div class="page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 6</span></div>
+  <p class="section-label">Ремонт и корекции</p>
+  <h2 class="h1">Как да поправиш<br><span>грешки</span></h2>
+  <div class="technique-card"><div class="tc-num">П1</div><div class="tc-body"><div class="tc-name">Потекло (дрипа) от лак</div><p class="tc-desc">Изчакай да изсъхне НАПЪЛНО. Шкурирай с P400 докато дрипата изчезне. Нанеси нов тънък слой. Ако потеканата е свежа — спри нанасянето и разнеси с четка.</p></div></div>
+  <div class="technique-card blue-left"><div class="tc-num b">П2</div><div class="tc-body"><div class="tc-name">Мехури (bubble) от лак</div><p class="tc-desc">Причина: четката е нанесена прекалено бързо. Изчакай, шкурирай мехурите с P320. Нанеси нов слой бавно, с дълги преминавания без повтаряне на мокра повърхност.</p></div></div>
+  <div class="technique-card green-left"><div class="tc-num g">П3</div><div class="tc-body"><div class="tc-name">Непокрити петна (пропуснати места)</div><p class="tc-desc">Нанеси нов слой след изсъхване на предишния. Не се опитвай да поправяш мокро. Ако е масло — шкурирай лека P400 и нанеси нов слой.</p></div></div>
+  <div class="technique-card"><div class="tc-num">П4</div><div class="tc-body"><div class="tc-name">Прах, залепнал в лака</div><p class="tc-desc">Шкурирай НАПЪЛНО изсъхналия слой с P400. Почисти внимателно с навлажнен парцал. Изчакай 15 мин. Нанеси нов слой в по-чисти условия (затвори прозорците).</p></div></div>
+  <div class="technique-card blue-left"><div class="tc-num b">П5</div><div class="tc-body"><div class="tc-name">Пожълтяване с времето</div><p class="tc-desc">Алкидните лакове пожълтяват. За светло дърво (клен, бреза) избирай лак на водна основа или полиуретан без пожълтяване. Шеллакът пожълтява естествено и красиво.</p></div></div>
+
+  <div class="tip-box" style="margin-top:4mm">Ако ремонтираш стара мебел: пробвай финиша на скрито място (долу, отзад). Нов слой не се свързва добре с всеки стар финиш — може да е нужно пълно сваляне.</div>
+</div>
+
+<!-- PAGE 7: CLOSING -->
+<div class="page closing-page page-last">
+  <div class="closing-border"></div>
+  <div class="closing-icon">🪵</div>
+  <h2 class="closing-h1">Финишът<br><span>прави разликата</span></h2>
+  <p class="closing-p">Добре обработената повърхност е разликата между "направено у дома" и "може да е от магазина". Не бързай с финиша — подготвяй, нанасяй тънко и изчаквай.</p>
+  <p class="closing-footer">Майстор на Приспособленията · Наръчник за повърхностна обработка · 2026</p>
+</div>
+
+</body>
+</html>

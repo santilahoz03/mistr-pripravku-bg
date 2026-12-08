@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<title>Работилница под контрол — организация и поддръжка</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap');
+@page { size: 210mm 297mm; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Montserrat', Arial, sans-serif; background: #F4EFE4; color: #16191C; font-size: 11pt; }
+:root { --dark: #14181C; --mid: #1E252C; --gold: #FFC21A; --blue: #5B9BFF; --paper: #F4EFE4; --red: #E05C5C; --green: #3DAA6A; --light-text: #C8D0DC; }
+.page { page-break-after: always; width: 210mm; min-height: 297mm; padding: 0; display: flex; flex-direction: column; }
+.page-last { page-break-after: avoid; }
+.cover { background: var(--dark); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20mm; text-align: center; position: relative; }
+.cover-border { position: absolute; top: 10mm; left: 10mm; right: 10mm; bottom: 10mm; border: 2px solid rgba(255,194,26,0.3); border-radius: 8px; pointer-events: none; }
+.cover-badge { font-size: 8pt; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 12mm; font-weight: 700; }
+.cover-title { font-size: 28pt; font-weight: 900; color: white; line-height: 1.1; margin-bottom: 6mm; }
+.cover-title span { color: var(--gold); }
+.cover-subtitle { font-size: 11pt; color: var(--light-text); max-width: 120mm; line-height: 1.6; margin-bottom: 10mm; }
+.cover-count { display: flex; gap: 8mm; margin-top: 8mm; }
+.count-box { background: var(--mid); border: 2px solid rgba(255,194,26,0.3); border-radius: 8px; padding: 5mm 8mm; text-align: center; }
+.count-box .num { display: block; font-size: 20pt; font-weight: 900; color: var(--gold); }
+.count-box .lbl { display: block; font-size: 7.5pt; color: var(--light-text); text-transform: uppercase; letter-spacing: 1px; margin-top: 1mm; }
+.cover-footer { font-size: 7.5pt; color: rgba(200,208,220,0.4); text-transform: uppercase; letter-spacing: 1.5px; margin-top: 12mm; }
+.content-page { background: var(--paper); padding: 13mm 15mm; }
+.page-header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 3mm; border-bottom: 1px solid rgba(0,0,0,0.1); margin-bottom: 6mm; font-size: 8pt; }
+.brand { font-weight: 800; letter-spacing: 1px; text-transform: uppercase; font-size: 8pt; }
+.pn { color: rgba(0,0,0,0.4); }
+.section-label { font-size: 7.5pt; letter-spacing: 1.5px; text-transform: uppercase; color: var(--blue); font-weight: 700; margin-bottom: 5mm; padding-bottom: 2mm; border-bottom: 1px solid rgba(91,155,255,0.2); }
+.section-label.gold { color: var(--gold); border-color: rgba(255,194,26,0.2); }
+.h1 { font-size: 17pt; font-weight: 900; color: var(--dark); margin-bottom: 3mm; line-height: 1.2; }
+.h1 span { color: var(--gold); }
+.lead { font-size: 9.5pt; color: #555; line-height: 1.6; margin-bottom: 5mm; }
+.tip-box { background: white; border-radius: 8px; padding: 4mm 6mm; border-left: 4px solid var(--gold); margin-bottom: 4mm; font-size: 9pt; color: #444; line-height: 1.5; }
+.tip-box.blue { border-left-color: var(--blue); }
+.tip-box.green { border-left-color: var(--green); }
+.tip-box.red { border-left-color: var(--red); }
+.check-section { background: white; border-radius: 10px; padding: 5mm 7mm; margin-bottom: 5mm; }
+.check-section h3 { font-size: 10pt; font-weight: 800; color: var(--dark); margin-bottom: 3mm; display: flex; align-items: center; gap: 2mm; }
+.check-section h3 .dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.check-section h3 .dot.gold { background: var(--gold); }
+.check-section h3 .dot.blue { background: var(--blue); }
+.check-section h3 .dot.green { background: var(--green); }
+.check-list { list-style: none; padding: 0; }
+.check-list li { font-size: 9pt; color: #444; padding: 1.5mm 0 1.5mm 20pt; position: relative; border-bottom: 1px solid rgba(0,0,0,0.05); line-height: 1.4; }
+.check-list li:last-child { border-bottom: none; }
+.check-list li::before { content: '□'; position: absolute; left: 0; color: rgba(0,0,0,0.3); font-size: 11pt; top: 1mm; }
+.check-list li strong { color: var(--dark); }
+.table-wrap { background: white; border-radius: 8px; overflow: hidden; margin-bottom: 5mm; }
+.table-wrap table { width: 100%; border-collapse: collapse; font-size: 8.5pt; }
+.table-wrap th { background: var(--dark); color: white; padding: 2.5mm 3mm; text-align: left; font-weight: 700; font-size: 8pt; }
+.table-wrap td { padding: 2mm 3mm; border-bottom: 1px solid rgba(0,0,0,0.06); color: #444; }
+.table-wrap tr:last-child td { border-bottom: none; }
+.table-wrap tr:nth-child(even) td { background: rgba(0,0,0,0.02); }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+.closing-page { background: var(--dark); color: white; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20mm; text-align: center; position: relative; }
+.closing-border { position: absolute; top: 10mm; left: 10mm; right: 10mm; bottom: 10mm; border: 2px solid rgba(255,194,26,0.2); border-radius: 8px; pointer-events: none; }
+.closing-icon { font-size: 42pt; margin-bottom: 7mm; }
+.closing-h1 { font-size: 22pt; font-weight: 900; color: white; margin-bottom: 4mm; line-height: 1.2; }
+.closing-h1 span { color: var(--gold); }
+.closing-p { font-size: 10.5pt; color: var(--light-text); max-width: 130mm; line-height: 1.65; margin-bottom: 10mm; }
+.closing-footer { font-size: 7.5pt; color: rgba(200,208,220,0.4); text-transform: uppercase; letter-spacing: 1.5px; }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="page cover">
+  <div class="cover-border"></div>
+  <div class="cover-badge">Майстор на Приспособленията — Управление</div>
+  <h1 class="cover-title">Работилница<br><span>под контрол</span></h1>
+  <p class="cover-subtitle">Организация, поддръжка, безопасност и планиране на проекти в домашната работилница</p>
+  <div class="cover-count">
+    <div class="count-box"><span class="num">4</span><span class="lbl">Системи</span></div>
+    <div class="count-box"><span class="num">∞</span><span class="lbl">Часове спестени</span></div>
+    <div class="count-box"><span class="num">0</span><span class="lbl">Злополуки</span></div>
+  </div>
+  <p class="cover-footer">Майстор на Приспособленията · Управление · 2026</p>
+</div>
+
+<!-- PAGE 2: ORGANIZATION -->
+<div class="page content-page">
+  <div class="page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 2</span></div>
+  <p class="section-label">Система 1 — Организация</p>
+  <h2 class="h1">5S система за<br><span>домашната работилница</span></h2>
+  <p class="lead">5S (Сортирай, Наредни, Почисти, Стандартизирай, Поддържай) е японска производствена методология, адаптирана за домашна работилница. Прилагането отнема 1 ден, спестява часове всяка седмица.</p>
+  <div class="check-section"><h3><span class="dot gold"></span>Стъпка 1: Сортирай (Seiri)</h3><ul class="check-list">
+    <li>Извади ВСИЧКО от работилницата</li>
+    <li>Раздели на: <strong>ползвам редовно / ползвам рядко / никога не ползвам</strong></li>
+    <li>Ненужните инструменти — подари, продай или изхвърли</li>
+    <li>Дублираните инструменти — задръж само най-добрия</li>
+    <li>Материали без проект — изхвърли или архивирай</li>
+  </ul></div>
+  <div class="check-section"><h3><span class="dot blue"></span>Стъпка 2: Наредни (Seiton)</h3><ul class="check-list">
+    <li>Всеки инструмент има ЕДНО определено място</li>
+    <li>Най-използваните — на нивото на ръката, до основното работно място</li>
+    <li>Рядко използваните — по-далеч или на рафт</li>
+    <li>Маркирай местата с силует или надпис</li>
+    <li>Вертикалното съхранение спестява 60% от плота</li>
+  </ul></div>
+  <div class="check-section"><h3><span class="dot gold"></span>Стъпка 3: Почисти (Seiso)</h3><ul class="check-list">
+    <li>Почистване след ВСЯКА сесия (не само когато е мръсно)</li>
+    <li>Дървен прах по-малко от 15 мин. — прасковено почистване, не пране</li>
+    <li>Острите инструменти — обработи с масло след употреба</li>
+    <li>Под машините — трябва да се вижда подът (лесен достъп при проблем)</li>
+  </ul></div>
+</div>
+
+<!-- PAGE 3: MAINTENANCE -->
+<div class="page content-page">
+  <div class="page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 3</span></div>
+  <p class="section-label">Система 2 — Поддръжка на инструментите</p>
+  <h2 class="h1">График за<br><span>поддръжка</span></h2>
+  <div class="table-wrap">
+    <table>
+      <tr><th>Инструмент</th><th>Задача</th><th>Честота</th><th>Продукт</th></tr>
+      <tr><td>Всички длета</td><td>Заточване</td><td>След всяка употреба</td><td>Камък #1000/#6000</td></tr>
+      <tr><td>Ренде</td><td>Острие + настройка</td><td>По необходимост</td><td>Камък + шевер</td></tr>
+      <tr><td>Циркулярни дискове</td><td>Почистване от смола</td><td>Месечно</td><td>CMT-формула/WD-40</td></tr>
+      <tr><td>Маса на трион</td><td>Обезмасляване + масло</td><td>Месечно</td><td>Масло за машини</td></tr>
+      <tr><td>Бормашини</td><td>Смазване на зъбник</td><td>На 6 месеца</td><td>Литиева грес</td></tr>
+      <tr><td>Акум. батерии</td><td>Пълен разряд + зареждане</td><td>На 3 месеца</td><td>—</td></tr>
+      <tr><td>Шлангове и кабели</td><td>Проверка за повреди</td><td>Месечно</td><td>—</td></tr>
+      <tr><td>Шкурки/ленти</td><td>Инвентаризация</td><td>Месечно</td><td>—</td></tr>
+    </table>
+  </div>
+
+  <p class="section-label gold" style="margin-top:4mm">Заточване на длета и рендета</p>
+  <div class="two-col">
+    <div class="tip-box">Плоска страна: 2 мин. на #1000, 1 мин. на #6000. Движи с осмица — не кръг. Трябва да е огледален.</div>
+    <div class="tip-box blue">Скосената страна: 25° за длета, 30° за рендета. Угол-приспособление = задължително за начинаещи.</div>
+    <div class="tip-box green">Тест: наклонен ъгъл — ако острото реже косъм без натиск, е готово.</div>
+    <div class="tip-box">Дресиране: камъкът трябва да е плосък. Дресирай с диамантен лист на #200 преди заточване.</div>
+  </div>
+</div>
+
+<!-- PAGE 4: SAFETY -->
+<div class="page content-page">
+  <div class="page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 4</span></div>
+  <p class="section-label">Система 3 — Безопасност</p>
+  <h2 class="h1">Задължителни правила<br><span>за безопасност</span></h2>
+  <div class="tip-box red">Правило №1: Никога не работи с машина, когато си уморен, бързаш или се разсейваш. Повечето злополуки стават в последните 15 минути на работна сесия.</div>
+  <div class="check-section"><h3><span class="dot gold"></span>Лични предпазни средства (ЛПС)</h3><ul class="check-list">
+    <li><strong>Очила</strong> — при рязане, шлифоване, рендосване: задължителни</li>
+    <li><strong>Антифони или тапи</strong> — при машинна работа над 85 dB (трион, фреза, шлайф)</li>
+    <li><strong>Прахова маска FFP2 или FFP3</strong> — при шлифоване, рязане на МДФ</li>
+    <li><strong>Ръкавици</strong> — при работа с материали (не при въртящи се машини!)</li>
+    <li><strong>Обезопасени обувки</strong> — при тежки материали</li>
+  </ul></div>
+  <div class="check-section"><h3><span class="dot blue"></span>Правила за машинна безопасност</h3><ul class="check-list">
+    <li>Никога не премахвай предпазители — те са там с причина</li>
+    <li>Дрехи с широки ръкави — не при въртящи се машини</li>
+    <li>Поддържай работното поле почистено от стружки и стърготини</li>
+    <li>Острите инструменти са по-безопасни от тъпите (изискват по-малко натиск)</li>
+    <li>При засядане — спри машината, не теглеш/лостваш</li>
+    <li>Деца под 14 г. — само в присъствие на възрастен, без захранени машини</li>
+  </ul></div>
+  <div class="check-section"><h3><span class="dot gold"></span>Пожарна безопасност</h3><ul class="check-list">
+    <li>Пожарогасител тип ABC — видимо в работилницата</li>
+    <li>Парцали с масло за дърво изхвърляй в затворен метален контейнер (опасни!)</li>
+    <li>Лакове, бои, разредители — далеч от открит огън и топлина</li>
+    <li>Дървен прах + искра = пожар — прочиствай редовно прашния колектор</li>
+  </ul></div>
+</div>
+
+<!-- PAGE 5: PROJECT PLANNING -->
+<div class="page content-page">
+  <div class="page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 5</span></div>
+  <p class="section-label">Система 4 — Планиране на проекти</p>
+  <h2 class="h1">Нарезен лист и<br><span>изчисление на материали</span></h2>
+  <p class="lead">Преди да купиш нещо — изчисли. Нарезният лист спестява пари, пътувания и грешки.</p>
+  <div class="check-section"><h3><span class="dot gold"></span>Стъпки за всеки проект</h3><ul class="check-list">
+    <li>Нарисувай скица с ТОЧНИ размери (дори набъркана — стига да е с размери)</li>
+    <li>Изготви нарезен лист: списък на всяка отделна част с дължина × ширина × дебелина</li>
+    <li>Добави 10–15% надбавка за загуби при рязане (kerf + грешки)</li>
+    <li>Изчисли бр. листа шперплат: 2440×1220 mm стандарт</li>
+    <li>Изчисли линейни метри масив по секции (120×20 mm, 70×45 mm и т.н.)</li>
+    <li>Провери наличността в магазина ПРЕДИ да финализираш проекта</li>
+  </ul></div>
+  <div class="tip-box">Оптимизация на нарезния лист: нарисувай разрезите върху хартия (или ползвай сайта CutListOptimizer.com) за да намалиш отпадъка.</div>
+  <div class="check-section" style="margin-top:4mm"><h3><span class="dot blue"></span>Бюджет за проект</h3><ul class="check-list">
+    <li>Материали (масив / шперплат / МДФ / крепеж)</li>
+    <li>Финиш (масло, лак, боя, восък)</li>
+    <li>Нови инструменти (ако проектът изисква)</li>
+    <li>Резервен бюджет 15% за неочакваното</li>
+    <li>Час работа (за сравнение с магазинна цена)</li>
+  </ul></div>
+  <div class="tip-box blue" style="margin-top:3mm">Шаблон за бюджет: просто таблица в Excel/Sheets с 4 колони — Позиция, Количество, Цена/бр., Сума. Поддържай я за всеки проект.</div>
+</div>
+
+<!-- PAGE 6: CLOSING -->
+<div class="page closing-page page-last">
+  <div class="closing-border"></div>
+  <div class="closing-icon">🏭</div>
+  <h2 class="closing-h1">Работилницата,<br><span>която работи за теб</span></h2>
+  <p class="closing-p">Добре организираната работилница не само изглежда по-добре — тя работи по-безопасно, по-бързо и с по-малко стрес. Инвестицията на 1 ден за организация се изплаща за месец.</p>
+  <p class="closing-footer">Майстор на Приспособленията · Работилница под контрол · 2026</p>
+</div>
+
+</body>
+</html>

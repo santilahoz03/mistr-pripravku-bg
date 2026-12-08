@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<title>Усъвършенствани приспособления — 25 плана</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap');
+@page { size: 210mm 297mm; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Montserrat', Arial, sans-serif; background: #F4EFE4; color: #16191C; font-size: 11pt; }
+:root { --dark: #14181C; --mid: #1E252C; --gold: #FFC21A; --blue: #5B9BFF; --paper: #F4EFE4; --light-text: #C8D0DC; }
+.page { page-break-after: always; width: 210mm; min-height: 297mm; padding: 0; display: flex; flex-direction: column; }
+.page-last { page-break-after: avoid; }
+.cover { background: var(--dark); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20mm; text-align: center; position: relative; }
+.cover-border { position: absolute; top: 10mm; left: 10mm; right: 10mm; bottom: 10mm; border: 2px solid rgba(255,194,26,0.3); border-radius: 8px; pointer-events: none; }
+.cover-badge { font-size: 8pt; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 12mm; font-weight: 700; }
+.cover-title { font-size: 30pt; font-weight: 900; color: white; line-height: 1.1; margin-bottom: 6mm; }
+.cover-title span { color: var(--gold); }
+.cover-subtitle { font-size: 11pt; color: var(--light-text); max-width: 120mm; line-height: 1.6; margin-bottom: 10mm; }
+.cover-count { display: flex; gap: 8mm; margin-top: 8mm; }
+.count-box { background: var(--mid); border: 2px solid rgba(255,194,26,0.3); border-radius: 8px; padding: 5mm 8mm; text-align: center; }
+.count-box .num { display: block; font-size: 20pt; font-weight: 900; color: var(--gold); }
+.count-box .lbl { display: block; font-size: 7.5pt; color: var(--light-text); text-transform: uppercase; letter-spacing: 1px; margin-top: 1mm; }
+.cover-footer { font-size: 7.5pt; color: rgba(200,208,220,0.4); text-transform: uppercase; letter-spacing: 1.5px; margin-top: 12mm; }
+.jigs-page { background: var(--paper); padding: 11mm 14mm; }
+.page-header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 3mm; border-bottom: 1px solid rgba(0,0,0,0.1); margin-bottom: 5mm; font-size: 8pt; }
+.brand { font-weight: 800; letter-spacing: 1px; text-transform: uppercase; font-size: 8pt; }
+.pn { color: rgba(0,0,0,0.4); }
+.section-label { font-size: 7.5pt; letter-spacing: 1.5px; text-transform: uppercase; color: var(--blue); font-weight: 700; margin-bottom: 4mm; padding-bottom: 2mm; border-bottom: 1px solid rgba(91,155,255,0.2); }
+.jig-card { background: white; border-radius: 8px; padding: 4mm 5mm; margin-bottom: 3.5mm; border-left: 3px solid var(--gold); display: flex; gap: 4mm; align-items: flex-start; }
+.jig-card.bl { border-left-color: var(--blue); }
+.jig-num { font-size: 14pt; font-weight: 900; color: var(--gold); min-width: 9mm; text-align: center; padding-top: 1mm; flex-shrink: 0; }
+.jig-num.b { color: var(--blue); }
+.jig-body { flex: 1; }
+.jig-name { font-size: 9.5pt; font-weight: 800; color: var(--dark); margin-bottom: 1mm; line-height: 1.3; }
+.jig-en { display: inline; font-size: 8pt; font-weight: 400; color: rgba(0,0,0,0.4); letter-spacing: 0.3px; }
+.jig-desc { font-size: 8.5pt; color: #555; line-height: 1.5; margin-bottom: 1.5mm; }
+.jig-tags { display: flex; gap: 2mm; flex-wrap: wrap; }
+.tag { font-size: 7pt; padding: 1.5pt 5pt; border-radius: 4px; font-weight: 600; }
+.tag-g { background: rgba(255,194,26,0.15); color: #7a5a00; }
+.tag-b { background: rgba(91,155,255,0.12); color: #1a4a99; }
+.closing-page { background: var(--dark); color: white; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20mm; text-align: center; position: relative; }
+.closing-border { position: absolute; top: 10mm; left: 10mm; right: 10mm; bottom: 10mm; border: 2px solid rgba(255,194,26,0.2); border-radius: 8px; pointer-events: none; }
+.closing-icon { font-size: 42pt; margin-bottom: 7mm; }
+.closing-h1 { font-size: 22pt; font-weight: 900; color: white; margin-bottom: 4mm; line-height: 1.2; }
+.closing-h1 span { color: var(--gold); }
+.closing-p { font-size: 10.5pt; color: var(--light-text); max-width: 130mm; line-height: 1.65; margin-bottom: 8mm; }
+.closing-steps { display: flex; gap: 6mm; margin-bottom: 10mm; }
+.closing-step { background: var(--mid); border: 2px solid rgba(255,194,26,0.3); border-radius: 10px; padding: 5mm 7mm; text-align: center; max-width: 50mm; }
+.closing-step .step-num { font-size: 18pt; font-weight: 900; color: var(--gold); display: block; margin-bottom: 2mm; }
+.closing-step p { font-size: 8.5pt; color: var(--light-text); line-height: 1.4; }
+.closing-footer { font-size: 7.5pt; color: rgba(200,208,220,0.4); text-transform: uppercase; letter-spacing: 1.5px; }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="page cover">
+  <div class="cover-border"></div>
+  <div class="cover-badge">Майстор на Приспособленията — Напреднали</div>
+  <h1 class="cover-title">Усъвършенствани<br><span>приспособления</span></h1>
+  <p class="cover-subtitle">25 прецизни шаблона за сложни съединения, фрезоване, циркулярна трона и специални техники</p>
+  <div class="cover-count">
+    <div class="count-box"><span class="num">25</span><span class="lbl">Плана</span></div>
+    <div class="count-box"><span class="num">5</span><span class="lbl">Категории</span></div>
+    <div class="count-box"><span class="num">↑↑</span><span class="lbl">Ниво: Напреднал</span></div>
+  </div>
+  <p class="cover-footer">Майстор на Приспособленията · Напреднали · 2026</p>
+</div>
+
+<!-- PAGE 2: Plans 1-5 (Усъвършенствани съединения) -->
+<div class="page jigs-page">
+  <div class="page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 2</span></div>
+  <p class="section-label">Категория А — Усъвършенствани съединения (1–5)</p>
+  <div class="jig-card"><div class="jig-num">1</div><div class="jig-body"><div class="jig-name">Шаблон за ласточкова опашка <span class="jig-en">(Dovetail Jig)</span></div><p class="jig-desc">Прецизен шаблон за ръчна фреза. Регулируем ъгъл 1:5 (мека дървесина) или 1:8 (твърда). МДФ 18 mm + алуминиева водеща лата. Нарезен лист: водеща лата + 2 упора + барака.</p><div class="jig-tags"><span class="tag tag-g">Напреднал</span><span class="tag tag-b">3–4 ч.</span></div></div></div>
+  <div class="jig-card bl"><div class="jig-num b">2</div><div class="jig-body"><div class="jig-name">Шаблон за кутийно съединение <span class="jig-en">(Box Joint Jig)</span></div><p class="jig-desc">Шаблон с точна стъпка: за дърветата 6, 8 или 10 mm. Монтиран на напречния профил на трион. Дъбов шплинт за прецизно повтарящи се пропуски.</p><div class="jig-tags"><span class="tag tag-g">Среден+</span><span class="tag tag-b">2–3 ч.</span></div></div></div>
+  <div class="jig-card"><div class="jig-num">3</div><div class="jig-body"><div class="jig-name">Шаблон за шип и гнездо <span class="jig-en">(Mortise &amp; Tenon Jig)</span></div><p class="jig-desc">Двупосочен шаблон — за ръчна фреза при гнездото и за трион при шипа. Регулируем за различни дебелини на материала. Прецизност до 0.5 mm.</p><div class="jig-tags"><span class="tag tag-g">Напреднал</span><span class="tag tag-b">4–5 ч.</span></div></div></div>
+  <div class="jig-card bl"><div class="jig-num b">4</div><div class="jig-body"><div class="jig-name">Приспособление за клинообразно съединение <span class="jig-en">(Wedge Joint)</span></div><p class="jig-desc">Прост ъглов шаблон за рязане на клинове с точен ъгъл. Шперплат 15 mm. Идеален за изработка на крака с наклон и за рамки.</p><div class="jig-tags"><span class="tag tag-g">Начинаещ+</span><span class="tag tag-b">1–2 ч.</span></div></div></div>
+  <div class="jig-card"><div class="jig-num">5</div><div class="jig-body"><div class="jig-name">Шаблон за плъзгаща ласточкова опашка <span class="jig-en">(Sliding Dovetail Jig)</span></div><p class="jig-desc">Шаблон за фрезоване на канал и шип в плъзгаща ласточкова опашка. МДФ + водеща шина. За рафтове и разделители без видими крепежи.</p><div class="jig-tags"><span class="tag tag-g">Напреднал</span><span class="tag tag-b">2–3 ч.</span></div></div></div>
+</div>
+
+<!-- PAGE 3: Plans 6-10 (Прецизно фрезоване) -->
+<div class="page jigs-page">
+  <div class="page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 3</span></div>
+  <p class="section-label">Категория Б — Прецизно фрезоване (6–10)</p>
+  <div class="jig-card"><div class="jig-num">6</div><div class="jig-body"><div class="jig-name">Водеща линийка за ръчна фреза <span class="jig-en">(Router Guide Rail)</span></div><p class="jig-desc">Алтернатива на фабричния рейл — MDF 18 mm с точен ребро. Монтира се с тресчотки-скоби. Дава точни успоредни разрези с ръчна фреза на разстояния до 60 cm.</p><div class="jig-tags"><span class="tag tag-g">Среден</span><span class="tag tag-b">2–3 ч.</span></div></div></div>
+  <div class="jig-card bl"><div class="jig-num b">7</div><div class="jig-body"><div class="jig-name">Шаблон за фрезоване на кръгове <span class="jig-en">(Circle Routing Jig)</span></div><p class="jig-desc">Регулируем трамел за ръчна фреза — от 100 до 500 mm диаметър. Шперплат 12 mm + болт M6 за шарнир. Идеален за кръгли маси, решетки и декорации.</p><div class="jig-tags"><span class="tag tag-g">Среден</span><span class="tag tag-b">2–3 ч.</span></div></div></div>
+  <div class="jig-card"><div class="jig-num">8</div><div class="jig-body"><div class="jig-name">Приспособление за панелно фрезоване <span class="jig-en">(Panel Raising Jig)</span></div><p class="jig-desc">Шейна, която наклонява панела за ръчна фреза при вертикална работа. За изработка на фасади с профил. МДФ 18 mm + ъгъл 15°.</p><div class="jig-tags"><span class="tag tag-g">Напреднал</span><span class="tag tag-b">3–4 ч.</span></div></div></div>
+  <div class="jig-card bl"><div class="jig-num b">9</div><div class="jig-body"><div class="jig-name">Шейна за копиране на профили <span class="jig-en">(Coping Sled)</span></div><p class="jig-desc">Шейна под 90° за фрезоване на краищата на рамкови части. Предотвратява откъсването на влакното при кросс-грейн фрезоване. МДФ + упор.</p><div class="jig-tags"><span class="tag tag-g">Среден+</span><span class="tag tag-b">3 ч.</span></div></div></div>
+  <div class="jig-card"><div class="jig-num">10</div><div class="jig-body"><div class="jig-name">Шаблон за гнезда на пантите <span class="jig-en">(Hinge Mortise Jig)</span></div><p class="jig-desc">Шаблон с точни размери (60×25, 80×30 или 100×35 mm) за ръчна фреза при вграждане на панти. МДФ 12 mm + упори. Правото гнездо от първия опит.</p><div class="jig-tags"><span class="tag tag-g">Начинаещ+</span><span class="tag tag-b">2 ч.</span></div></div></div>
+</div>
+
+<!-- PAGE 4: Plans 11-15 (Маса циркулярна) -->
+<div class="page jigs-page">
+  <div class="page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 4</span></div>
+  <p class="section-label">Категория В — Масична циркулярна трона (11–15)</p>
+  <div class="jig-card"><div class="jig-num">11</div><div class="jig-body"><div class="jig-name">Шейна за напречни разрези <span class="jig-en">(Table Saw Crosscut Sled)</span></div><p class="jig-desc">Прецизна шейна за точни напречни разрези. Два успоредни нос в каналите на масата. МДФ 18 mm + алуминиев L-профил 40×40 mm. Задължителна настройка под точно 90°.</p><div class="jig-tags"><span class="tag tag-g">Напреднал</span><span class="tag tag-b">5–6 ч.</span></div></div></div>
+  <div class="jig-card bl"><div class="jig-num b">12</div><div class="jig-body"><div class="jig-name">Шаблон за ъглови разрези <span class="jig-en">(Miter Sled)</span></div><p class="jig-desc">Шейна с два упора под 45° (ляво и дясно) за точно ъглово рязане. МДФ 18 mm + метални ъглови упори. По-точен от фабричния митерен упор.</p><div class="jig-tags"><span class="tag tag-g">Напреднал</span><span class="tag tag-b">4–5 ч.</span></div></div></div>
+  <div class="jig-card"><div class="jig-num">13</div><div class="jig-body"><div class="jig-name">Шаблон за конусни разрези <span class="jig-en">(Tapering Jig)</span></div><p class="jig-desc">Регулируем шаблон за рязане на конусни крака. Настройва се на нужния ъгъл и го повтаря за всяка нога. Алуминиев профил + шарнир + скала в градуси.</p><div class="jig-tags"><span class="tag tag-g">Среден</span><span class="tag tag-b">3 ч.</span></div></div></div>
+  <div class="jig-card bl"><div class="jig-num b">14</div><div class="jig-body"><div class="jig-name">Приспособление за шипове на трион <span class="jig-en">(Tenon Jig for Table Saw)</span></div><p class="jig-desc">Вертикален шаблон за рязане на шипове с масична циркулярна трона. МДФ 18 mm + метален упор. Регулируем за различни дебелини и дължини на шипа.</p><div class="jig-tags"><span class="tag tag-g">Напреднал</span><span class="tag tag-b">3–4 ч.</span></div></div></div>
+  <div class="jig-card"><div class="jig-num">15</div><div class="jig-body"><div class="jig-name">Шаблон за ламелни съединения <span class="jig-en">(Spline Jig)</span></div><p class="jig-desc">Шаблон за рязане на канали за ламели (biscuit-style) с трион или ръчна фреза. МДФ + упор за край на плоча. За укрепване на рамки и мит&shy;ерни съединения.</p><div class="jig-tags"><span class="tag tag-g">Среден</span><span class="tag tag-b">2 ч.</span></div></div></div>
+</div>
+
+<!-- PAGE 5: Plans 16-20 -->
+<div class="page jigs-page">
+  <div class="page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 5</span></div>
+  <p class="section-label">Категория Г — Пробиване и специални (16–20)</p>
+  <div class="jig-card"><div class="jig-num">16</div><div class="jig-body"><div class="jig-name">Усъвършенстван шаблон за дюбели <span class="jig-en">(Dowel Drilling Jig Advanced)</span></div><p class="jig-desc">Прецизен шаблон за редица дюбели с точно разстояние. Алуминиев блок с направляващи втулки. Работи на краища и повърхности. За сглобяване на рамки и корпуси.</p><div class="jig-tags"><span class="tag tag-g">Среден</span><span class="tag tag-b">2 ч.</span></div></div></div>
+  <div class="jig-card bl"><div class="jig-num b">17</div><div class="jig-body"><div class="jig-name">Шаблон за пеперудени вставки <span class="jig-en">(Butterfly Key Jig)</span></div><p class="jig-desc">Шаблон за изфрезоване на жлеб под пеперудена вставка (bow-tie) за стабилизиране на пукнатини. МДФ 12 mm + копирна втулка. За слаб и дъбов масив.</p><div class="jig-tags"><span class="tag tag-g">Напреднал</span><span class="tag tag-b">2–3 ч.</span></div></div></div>
+  <div class="jig-card"><div class="jig-num">18</div><div class="jig-body"><div class="jig-name">Приспособление за релси на чекмеджета <span class="jig-en">(Drawer Slide Jig)</span></div><p class="jig-desc">Шаблон за точно позициониране на релси за чекмедже — хоризонтално и вертикално. МДФ + L-упори. Монтаж на 10 релси с еднаква точност без измерване.</p><div class="jig-tags"><span class="tag tag-g">Среден</span><span class="tag tag-b">2 ч.</span></div></div></div>
+  <div class="jig-card bl"><div class="jig-num b">19</div><div class="jig-body"><div class="jig-name">Шаблон за джобни отвори <span class="jig-en">(Pocket Hole Jig)</span></div><p class="jig-desc">Шаблон за наклонено пробиване на джобни отвори (алтернатива на Kreg Jig). МДФ 18 mm + метална направляваща втулка 9.5 mm. За бързо сглобяване на рамки и корпуси.</p><div class="jig-tags"><span class="tag tag-g">Начинаещ+</span><span class="tag tag-b">1–2 ч.</span></div></div></div>
+  <div class="jig-card"><div class="jig-num">20</div><div class="jig-body"><div class="jig-name">Приспособление за наклон на крака <span class="jig-en">(Chair Leg Angle Jig)</span></div><p class="jig-desc">Шаблон за пробиване и рязане под двоен ъгъл за наклонени столови крака. Регулируем за наклон от 2° до 12°. МДФ + шарнирни болтове + ъгломер.</p><div class="jig-tags"><span class="tag tag-g">Напреднал</span><span class="tag tag-b">4–5 ч.</span></div></div></div>
+</div>
+
+<!-- PAGE 6: Plans 21-25 -->
+<div class="page jigs-page">
+  <div class="page-header"><span class="brand">Майстор на Приспособленията</span><span class="pn">стр. 6</span></div>
+  <p class="section-label">Категория Д — Специални техники (21–25)</p>
+  <div class="jig-card"><div class="jig-num">21</div><div class="jig-body"><div class="jig-name">Шаблон за мостово съединение <span class="jig-en">(Bridle Joint Jig)</span></div><p class="jig-desc">Шаблон за точно рязане на открит шип и вилица (bridle joint). МДФ + метален упор. За рамки на порти и врати — по-здраво от обикновен шип и гнездо.</p><div class="jig-tags"><span class="tag tag-g">Напреднал</span><span class="tag tag-b">3 ч.</span></div></div></div>
+  <div class="jig-card bl"><div class="jig-num b">22</div><div class="jig-body"><div class="jig-name">Приспособление за кутийни греди <span class="jig-en">(Box Beam Jig)</span></div><p class="jig-desc">Шаблон за точно наредени отвори при сглобяване на кутийни греди (hollow box beam) от шперплат. Шперплат 15 mm + дистанционери за дюбели.</p><div class="jig-tags"><span class="tag tag-g">Напреднал</span><span class="tag tag-b">3–4 ч.</span></div></div></div>
+  <div class="jig-card"><div class="jig-num">23</div><div class="jig-body"><div class="jig-name">Опора при стругуване <span class="jig-en">(Spindle Turning Steady Rest)</span></div><p class="jig-desc">Три-точкова опора за дълги шпиндели при стругуване — предотвратява вибрации. МДФ 18 mm + лагери 608ZZ. Монтира се на банка на струга.</p><div class="jig-tags"><span class="tag tag-g">Напреднал</span><span class="tag tag-b">3–4 ч.</span></div></div></div>
+  <div class="jig-card bl"><div class="jig-num b">24</div><div class="jig-body"><div class="jig-name">Приспособление за подрязване на кант <span class="jig-en">(Edge Banding Trimmer Jig)</span></div><p class="jig-desc">Шаблон за ходене с ръчна фреза покрай кантирана плоча за точно изрязване на излишния кант. МДФ + копирна втулка + ограничителен упор.</p><div class="jig-tags"><span class="tag tag-g">Среден</span><span class="tag tag-b">2 ч.</span></div></div></div>
+  <div class="jig-card"><div class="jig-num">25</div><div class="jig-body"><div class="jig-name">Компас за изрязване на седалки <span class="jig-en">(Chair Seat Compass Jig)</span></div><p class="jig-desc">Регулируем шаблон за изрязване на елипсовидни и неправилни форми на столови седалки с лобзик. Алуминиева пръчка + въртящ шарнир + крайни упори.</p><div class="jig-tags"><span class="tag tag-g">Напреднал</span><span class="tag tag-b">3 ч.</span></div></div></div>
+</div>
+
+<!-- CLOSING -->
+<div class="page closing-page page-last">
+  <div class="closing-border"></div>
+  <div class="closing-icon">🔩</div>
+  <h2 class="closing-h1">25 приспособления за<br><span>прецизна работа</span></h2>
+  <p class="closing-p">Всяко от тези приспособления е проектирано за многократна употреба и точни повторяеми резултати. Инвестицията от 2–5 часа се изплаща след първото ползване.</p>
+  <div class="closing-steps">
+    <div class="closing-step"><span class="step-num">1</span><p>Избери проекта и приспособлението му</p></div>
+    <div class="closing-step"><span class="step-num">2</span><p>Настрой и тествай на отрязък</p></div>
+    <div class="closing-step"><span class="step-num">3</span><p>Работи с увереност</p></div>
+  </div>
+  <p class="closing-footer">Майстор на Приспособленията · Усъвършенствани приспособления · 2026</p>
+</div>
+
+</body>
+</html>
